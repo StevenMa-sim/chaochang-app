@@ -1,0 +1,799 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1440">
+<meta name="description" content="潮厂直连 · 广东潮汕源头工厂直采平台，AI 语义找厂，实地验厂，一手价格。">
+<title>潮厂直连 · 潮汕源头厂家直供网</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0;min-height:100%;background:#E9E9E6}
+body{font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;color:#1C1C1A;-webkit-font-smoothing:antialiased;display:flex;flex-direction:column;align-items:center}
+#stage{position:relative;overflow:hidden;margin:0 auto;flex:none}
+.page{position:absolute;top:0;left:0;width:1440px;transform-origin:top left;background:#F5F5F4}
+.page[hidden]{display:none}
+[data-nav],[data-action]{cursor:pointer}
+.active-filter{color:#C65124 !important}
+.active-page{background:#E8622A !important}
+.active-page *{color:#FFFFFF !important}
+
+.n3_1{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:1440px;background-color:#F5F5F4}
+.n3_4{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;height:34px;padding:0px 40px 0px 40px;background-color:#252523}
+.n3_5{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_6{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_7{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;height:78px;padding:0px 40px 0px 40px;background-color:#FFFFFF}
+.n3_8{display:flex;flex-direction:row;gap:10px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_9{position:relative;overflow:hidden;width:34px;height:34px;background-color:#E8622A;background-image:url('./assets/svg/3_9-20261202_114312875.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_10{width:34px;height:34px;background-color:#E8622A;border-radius:8px}
+.n3_11{width:10px;height:11px;background-color:#FFFFFF}
+.n3_12{width:5px;height:14px;background-color:#FFFFFF}
+.n3_13{width:18px;height:0px;border:1px solid #FFFFFF}
+.n3_14{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:22px;font-weight:700;color:#1C1C1A}
+.n3_15{display:flex;flex-direction:row;gap:30px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_16{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:500;color:#E8622A}
+.n3_17{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_18{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_19{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_20{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_21{display:flex;flex-direction:row;gap:20px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_22{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#4A4A46}
+.n3_23{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:11px 18px 11px 18px;background-color:#E8622A;border-radius:6px}
+.n3_24{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#FFFFFF}
+.n3_25{position:relative;overflow:hidden;width:100%;height:1px;background-color:#E4E3E0}
+.n3_26{display:flex;flex-direction:row;gap:48px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;height:560px;padding:0px 40px 0px 40px;background:linear-gradient(to right,#EDECEA 0%,#F5F5F4 100%)}
+.n3_27{display:flex;flex-direction:column;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:712px}
+.n3_28{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;align-items:center;overflow:hidden;padding:7px 13px 7px 13px;background-color:#FFFFFF;border:1px solid #D9D9D6;border-radius:5px}
+.n3_29{position:relative;overflow:hidden;width:7px;height:7px;background-color:#E8622A;border-radius:4px}
+.n3_30{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#6B6B66}
+.n3_31{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:48px;font-weight:700;line-height:64px;width:100%;color:#1C1C1A}
+.n3_32{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:400;line-height:26px;width:640px;color:#6B6B66}
+.n3_33{display:flex;flex-direction:row;gap:12px;justify-content:flex-start;align-items:center;overflow:hidden;width:680px;height:62px;padding:0px 8px 0px 18px;background-color:#FFFFFF;border:1px solid #D6D6D4;box-shadow:0px 6px 18px 0px rgba(26,26,26,0.06);border-radius:8px}
+.n3_34{position:relative;overflow:hidden;width:20px;height:20px;background-image:url('./assets/svg/3_34-20261202_114312920.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_35{width:11.8px;height:11.8px;border:1px solid #8A8A85}
+.n3_36{width:4.2px;height:4.2px;border:1px solid #8A8A85}
+.n3_37{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;width:100%;color:#9A9A95}
+.n3_38{display:flex;flex-direction:row;gap:5px;justify-content:flex-start;align-items:center;overflow:hidden;padding:5px 9px 5px 9px;background-color:#FBF0EA;border-radius:4px}
+.n3_39{position:relative;overflow:hidden;width:13px;height:13px;background-image:url('./assets/svg/3_39-20261202_114312958.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_40{width:10px;height:10px;background-color:#E8622A}
+.n3_41{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#C65124}
+.n3_42{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:center;overflow:hidden;height:46px;padding:0px 22px 0px 22px;background-color:#E8622A;border-radius:6px}
+.n3_43{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#FFFFFF}
+.n3_44{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_45{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_46{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:5px 10px 5px 10px;background-color:#EBEAE7;border-radius:4px}
+.n3_47{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#5A5A56}
+.n3_48{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:5px 10px 5px 10px;background-color:#EBEAE7;border-radius:4px}
+.n3_49{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#5A5A56}
+.n3_50{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:5px 10px 5px 10px;background-color:#EBEAE7;border-radius:4px}
+.n3_51{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#5A5A56}
+.n3_52{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:5px 10px 5px 10px;background-color:#EBEAE7;border-radius:4px}
+.n3_53{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#5A5A56}
+.n3_54{display:flex;flex-direction:column;gap:14px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:512px;padding:22px 24px 22px 24px;background-color:#252523;box-shadow:0px 16px 36px -8px rgba(18,18,18,0.2);border-radius:12px}
+.n3_55{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_56{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_57{position:relative;overflow:hidden;width:16px;height:16px;background-image:url('./assets/svg/3_57-20261202_114312992.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_58{width:12px;height:12px;background-color:#E8622A}
+.n3_59{width:2.8px;height:2.8px;background-color:#F2A17C}
+.n3_60{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#F5F5F2}
+.n3_61{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_62{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;width:100%;color:#B8B8B4}
+.n3_63{display:flex;flex-direction:row;flex-wrap:wrap;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_64{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:26px;padding:5px 9px 5px 9px;background-color:#3A3834;border-radius:4px}
+.n3_65{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E4E2DD}
+.n3_66{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:26px;padding:5px 9px 5px 9px;background-color:#3A3834;border-radius:4px}
+.n3_67{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E4E2DD}
+.n3_68{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:26px;padding:5px 9px 5px 9px;background-color:#3A3834;border-radius:4px}
+.n3_69{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E4E2DD}
+.n3_70{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:5px 9px 5px 9px;background-color:#4A3227;border-radius:4px}
+.n3_71{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#F2A17C}
+.n3_72{position:relative;overflow:hidden;width:100%;height:1px;background-color:#3A3834}
+.n3_73{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_74{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#F5F5F2}
+.n3_75{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#F2A17C}
+.n3_76{display:flex;flex-direction:row;gap:11px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;padding:11px 12px 11px 12px;background-color:#30302D;border-radius:7px}
+.n3_77{position:relative;overflow:hidden;width:22px;height:22px;background-color:#E8622A;border-radius:5px}
+.n3_78{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:12px;font-weight:700;text-align:center;width:22px;height:16px;color:#FFFFFF}
+.n3_79{display:flex;flex-direction:column;gap:3px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_80{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#F5F5F2}
+.n3_81{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_82{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:16px;font-weight:700;color:#F2A17C}
+.n3_83{display:flex;flex-direction:row;gap:11px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;padding:11px 12px 11px 12px;background-color:#30302D;border-radius:7px}
+.n3_84{position:relative;overflow:hidden;width:22px;height:22px;background-color:#4A4843;border-radius:5px}
+.n3_85{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:12px;font-weight:700;text-align:center;width:22px;height:16px;color:#C8C8C3}
+.n3_86{display:flex;flex-direction:column;gap:3px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_87{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#F5F5F2}
+.n3_88{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_89{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:16px;font-weight:700;color:#C8C8C3}
+.n3_90{display:flex;flex-direction:row;gap:11px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;padding:11px 12px 11px 12px;background-color:#30302D;border-radius:7px}
+.n3_91{position:relative;overflow:hidden;width:22px;height:22px;background-color:#4A4843;border-radius:5px}
+.n3_92{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:12px;font-weight:700;text-align:center;width:22px;height:16px;color:#C8C8C3}
+.n3_93{display:flex;flex-direction:column;gap:3px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_94{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#F5F5F2}
+.n3_95{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_96{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:16px;font-weight:700;color:#C8C8C3}
+.n3_97{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:flex-start;overflow:hidden;width:100%;padding:22px 40px 22px 40px;background-color:#FFFFFF}
+.n3_98{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_99{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:26px;font-weight:700;color:#1C1C1A}
+.n3_100{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_101{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_102{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:26px;font-weight:700;color:#1C1C1A}
+.n3_103{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_104{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_105{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:26px;font-weight:700;color:#1C1C1A}
+.n3_106{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_107{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_108{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:26px;font-weight:700;color:#1C1C1A}
+.n3_109{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_110{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_111{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:26px;font-weight:700;color:#1C1C1A}
+.n3_112{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_113{display:flex;flex-direction:column;gap:26px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:56px 40px 56px 40px}
+.n3_114{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:flex-end;overflow:hidden;width:100%}
+.n3_115{display:flex;flex-direction:column;gap:7px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_116{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;color:#E8622A}
+.n3_117{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:28px;font-weight:700;color:#1C1C1A}
+.n3_118{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#8A8A85}
+.n3_119{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_120{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_121{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:172px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E3E3E0;border-radius:9px}
+.n3_122{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_123{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:40px;height:40px;background-color:#FDF0E9;background-image:url('./assets/svg/3_123-20261202_114313034.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_124{position:relative;overflow:hidden;width:22px;height:22px}
+.n3_125{width:14px;height:11px;border:1px solid #E8622A;border-radius:2px}
+.n3_126{width:3px;height:3px;background-color:#E8622A}
+.n3_127{width:3px;height:3px;background-color:#E8622A}
+.n3_128{width:0px;height:2.5px;border:1px solid #E8622A}
+.n3_129{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#E8622A}
+.n3_130{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_131{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;width:100%;color:#8A8A85}
+.n3_132{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_133{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_134{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_135{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_136{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_137{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_138{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_139{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:172px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E3E3E0;border-radius:9px}
+.n3_140{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_141{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:40px;height:40px;background-color:#FDF0E9;background-image:url('./assets/svg/3_141-20261202_114313076.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_142{position:relative;overflow:hidden;width:22px;height:22px}
+.n3_143{width:9.941px;height:16px;border:1px solid #E8622A}
+.n3_144{width:6px;height:1.5px;border:1px solid #E8622A}
+.n3_145{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#E8622A}
+.n3_146{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_147{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;width:100%;color:#8A8A85}
+.n3_148{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_149{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_150{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_151{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_152{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_153{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_154{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_155{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:172px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E3E3E0;border-radius:9px}
+.n3_156{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_157{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:40px;height:40px;background-color:#FDF0E9;background-image:url('./assets/svg/3_157-20261202_114313147.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_158{position:relative;overflow:hidden;width:22px;height:22px}
+.n3_159{width:14px;height:14px;border:1px solid #E8622A}
+.n3_160{width:4px;height:4px;border:1px solid #E8622A}
+.n3_161{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#E8622A}
+.n3_162{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_163{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;width:100%;color:#8A8A85}
+.n3_164{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_165{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_166{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_167{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_168{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_169{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_170{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_171{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:172px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E3E3E0;border-radius:9px}
+.n3_172{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_173{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:40px;height:40px;background-color:#FDF0E9;background-image:url('./assets/svg/3_173-20261202_114313201.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_174{position:relative;overflow:hidden;width:22px;height:22px}
+.n3_175{width:16px;height:14px;border:1px solid #E8622A}
+.n3_176{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#E8622A}
+.n3_177{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_178{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;width:100%;color:#8A8A85}
+.n3_179{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_180{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_181{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_182{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_183{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_184{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_185{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_186{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:172px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E3E3E0;border-radius:9px}
+.n3_187{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_188{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:40px;height:40px;background-color:#FDF0E9;background-image:url('./assets/svg/3_188-20261202_114313260.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_189{position:relative;overflow:hidden;width:22px;height:22px}
+.n3_190{width:14px;height:14px;border:1px solid #E8622A}
+.n3_191{width:14px;height:14px;border:1px solid #E8622A}
+.n3_192{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#E8622A}
+.n3_193{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_194{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;width:100%;color:#8A8A85}
+.n3_195{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_196{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_197{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_198{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_199{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_200{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_201{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_202{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E3E3E0;border-radius:9px}
+.n3_203{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_204{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:40px;height:40px;background-color:#FDF0E9;background-image:url('./assets/svg/3_204-20261202_114313297.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:8px}
+.n3_205{position:relative;overflow:hidden;width:22px;height:22px}
+.n3_206{width:12px;height:16px;border:1px solid #E8622A}
+.n3_207{width:6px;height:0px;border:1px solid #E8622A}
+.n3_208{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#E8622A}
+.n3_209{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_210{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;width:100%;color:#8A8A85}
+.n3_211{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_212{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_213{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_214{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_215{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_216{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_217{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_218{display:flex;flex-direction:column;gap:26px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:56px 40px 56px 40px;background-color:#FFFFFF}
+.n3_219{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:flex-end;overflow:hidden;width:100%}
+.n3_220{display:flex;flex-direction:column;gap:7px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_221{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;color:#E8622A}
+.n3_222{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:28px;font-weight:700;color:#1C1C1A}
+.n3_223{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#8A8A85}
+.n3_224{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_225{display:flex;flex-direction:row;flex-wrap:wrap;gap:14px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_226{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;height:258px;background-color:#F5F5F3;border:1px solid #E5E5E3;border-radius:9px}
+.n3_227{position:relative;overflow:hidden;width:100%;height:150px;background-image:url('./assets/images/3_227-20261202_114313903.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_228{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#E8622A;border-radius:4px}
+.n3_229{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:500;color:#FFFFFF}
+.n3_230{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:15px 16px 15px 16px}
+.n3_231{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_232{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_233{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_234{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:21px;padding:4px 7px 4px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_235{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:500;color:#2E7D5B}
+.n3_236{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:22px;padding:4px 7px 4px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_237{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#2E7D5B}
+.n3_238{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_239{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_240{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;height:258px;background-color:#F5F5F3;border:1px solid #E5E5E3;border-radius:9px}
+.n3_241{position:relative;overflow:hidden;width:100%;height:150px;background-image:url('./assets/images/3_241-20261202_114313951.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_242{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#E8622A;border-radius:4px}
+.n3_243{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:500;color:#FFFFFF}
+.n3_244{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:15px 16px 15px 16px}
+.n3_245{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_246{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_247{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_248{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:21px;padding:4px 7px 4px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_249{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:500;color:#2E7D5B}
+.n3_250{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_251{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_252{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;height:258px;background-color:#F5F5F3;border:1px solid #E5E5E3;border-radius:9px}
+.n3_253{position:relative;overflow:hidden;width:100%;height:150px;background-image:url('./assets/images/3_253-20261202_114314009.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_254{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#E8622A;border-radius:4px}
+.n3_255{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:500;color:#FFFFFF}
+.n3_256{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:15px 16px 15px 16px}
+.n3_257{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_258{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_259{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_260{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:21px;padding:4px 7px 4px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_261{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:500;color:#2E7D5B}
+.n3_262{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_263{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_264{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;background-color:#F5F5F3;border:1px solid #E5E5E3;border-radius:9px}
+.n3_265{position:relative;overflow:hidden;width:100%;height:150px;background-image:url('./assets/images/3_265-20261202_114314073.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_266{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#E8622A;border-radius:4px}
+.n3_267{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:500;color:#FFFFFF}
+.n3_268{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:15px 16px 15px 16px}
+.n3_269{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_270{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_271{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_272{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:21px;padding:4px 7px 4px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_273{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:500;color:#2E7D5B}
+.n3_274{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 7px 4px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_275{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_276{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;padding:16px 20px 16px 20px;background-color:#252523;border-radius:8px}
+.n3_277{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_278{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#E4E2DD}
+.n3_279{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#E4E2DD}
+.n3_280{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#E4E2DD}
+.n3_281{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#E4E2DD}
+.n3_282{display:flex;flex-direction:column;gap:26px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:56px 40px 56px 40px;background-color:#F5F5F4}
+.n3_283{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:flex-end;overflow:hidden;width:100%}
+.n3_284{display:flex;flex-direction:column;gap:7px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_285{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;color:#E8622A}
+.n3_286{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:28px;font-weight:700;color:#1C1C1A}
+.n3_287{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#8A8A85}
+.n3_288{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_289{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_290{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:215px;height:284px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_291{position:relative;overflow:hidden;width:100%;height:180px;background-image:url('./assets/images/3_291-20261202_114314147.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_292{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:11px 12px 11px 12px}
+.n3_293{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;width:100%;color:#1C1C1A}
+.n3_294{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;overflow:hidden;width:100%}
+.n3_295{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:17px;font-weight:700;color:#E8622A}
+.n3_296{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_297{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_298{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:215px;height:267px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_299{position:relative;overflow:hidden;width:100%;height:180px;background-image:url('./assets/images/3_299-20261202_114314321.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_300{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:11px 12px 11px 12px}
+.n3_301{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;width:100%;color:#1C1C1A}
+.n3_302{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;overflow:hidden;width:100%}
+.n3_303{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:17px;font-weight:700;color:#E8622A}
+.n3_304{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_305{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_306{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:215px;height:267px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_307{position:relative;overflow:hidden;width:100%;height:180px;background-image:url('./assets/images/3_307-20261202_114314394.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_308{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:11px 12px 11px 12px}
+.n3_309{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;width:100%;color:#1C1C1A}
+.n3_310{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;overflow:hidden;width:100%}
+.n3_311{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:17px;font-weight:700;color:#E8622A}
+.n3_312{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_313{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_314{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:215px;height:267px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_315{position:relative;overflow:hidden;width:100%;height:180px;background-image:url('./assets/images/3_315-20261202_114314468.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_316{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:11px 12px 11px 12px}
+.n3_317{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;width:100%;color:#1C1C1A}
+.n3_318{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;overflow:hidden;width:100%}
+.n3_319{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:17px;font-weight:700;color:#E8622A}
+.n3_320{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_321{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_322{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:215px;height:267px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_323{position:relative;overflow:hidden;width:100%;height:180px;background-image:url('./assets/images/3_323-20261202_114314527.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_324{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:11px 12px 11px 12px}
+.n3_325{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;width:100%;color:#1C1C1A}
+.n3_326{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;overflow:hidden;width:100%}
+.n3_327{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:17px;font-weight:700;color:#E8622A}
+.n3_328{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_329{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_330{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:215px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_331{position:relative;overflow:hidden;width:100%;height:180px;background-image:url('./assets/images/3_331-20261202_114314601.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_332{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:11px 12px 11px 12px}
+.n3_333{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;width:100%;color:#1C1C1A}
+.n3_334{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;overflow:hidden;width:100%}
+.n3_335{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:17px;font-weight:700;color:#E8622A}
+.n3_336{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#8A8A85}
+.n3_337{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_338{display:flex;flex-direction:column;gap:26px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:56px 40px 56px 40px;background-color:#252523}
+.n3_339{display:flex;flex-direction:column;gap:8px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_340{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.5px;color:#E8622A}
+.n3_341{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:28px;font-weight:700;color:#F5F5F2}
+.n3_342{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#8A8A85}
+.n3_343{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_344{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;height:150px;padding:18px 18px 18px 18px;background-color:#30302D;border-radius:8px}
+.n3_345{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:8px 8px 8px 8px;background-color:#3A3834;background-image:url('./assets/svg/3_345-20261202_114313353.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:6px}
+.n3_346{position:relative;overflow:hidden;width:20px;height:20px}
+.n3_347{width:14px;height:14px;border:1px solid #F2A17C}
+.n3_348{width:8px;height:3px;border:1px solid #F2A17C}
+.n3_349{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#F5F5F2}
+.n3_350{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;line-height:19px;width:100%;color:#9A9A95}
+.n3_351{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;height:150px;padding:18px 18px 18px 18px;background-color:#30302D;border-radius:8px}
+.n3_352{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:8px 8px 8px 8px;background-color:#3A3834;background-image:url('./assets/svg/3_352-20261202_114313422.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:6px}
+.n3_353{position:relative;overflow:hidden;width:20px;height:20px}
+.n3_354{width:14px;height:10px;border:1px solid #F2A17C}
+.n3_355{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#F5F5F2}
+.n3_356{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;line-height:19px;width:100%;color:#9A9A95}
+.n3_357{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;height:150px;padding:18px 18px 18px 18px;background-color:#30302D;border-radius:8px}
+.n3_358{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:8px 8px 8px 8px;background-color:#3A3834;background-image:url('./assets/svg/3_358-20261202_114313469.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:6px}
+.n3_359{position:relative;overflow:hidden;width:20px;height:20px}
+.n3_360{width:14px;height:14px;border:1px solid #F2A17C}
+.n3_361{width:14px;height:14px;border:1px solid #F2A17C}
+.n3_362{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#F5F5F2}
+.n3_363{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;line-height:19px;width:100%;color:#9A9A95}
+.n3_364{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:437px;padding:18px 18px 18px 18px;background-color:#30302D;border-radius:8px}
+.n3_365{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:8px 8px 8px 8px;background-color:#3A3834;background-image:url('./assets/svg/3_365-20261202_114313522.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center;border-radius:6px}
+.n3_366{position:relative;overflow:hidden;width:20px;height:20px}
+.n3_367{width:14px;height:14px;background-color:#F2A17C}
+.n3_368{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#F5F5F2}
+.n3_369{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;line-height:19px;width:100%;color:#9A9A95}
+.n3_370{display:flex;flex-direction:column;gap:28px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:36px 40px 24px 40px;background-color:#FFFFFF}
+.n3_371{display:flex;flex-direction:row;gap:40px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_372{display:flex;flex-direction:column;gap:10px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:360px}
+.n3_373{display:flex;flex-direction:row;gap:9px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_374{position:relative;overflow:hidden;width:28px;height:28px;background-image:url('./assets/svg/3_374-20261202_114313554.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_375{width:28px;height:28px;background-color:#E8622A;border-radius:7px}
+.n3_376{width:10px;height:9.5px;background-color:#FFFFFF}
+.n3_377{width:5px;height:12px;background-color:#FFFFFF}
+.n3_378{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:19px;font-weight:700;color:#1C1C1A}
+.n3_379{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;line-height:21px;width:100%;color:#8A8A85}
+.n3_380{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;line-height:20px;color:#6B6B66}
+.n3_381{display:flex;flex-direction:column;gap:11px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_382{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_383{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_384{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_385{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_386{display:flex;flex-direction:column;gap:11px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_387{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_388{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_389{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_390{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_391{display:flex;flex-direction:column;gap:11px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_392{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_393{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_394{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_395{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#8A8A85}
+.n3_399{position:relative;overflow:hidden;width:100%;height:1px;background-color:#EFEFED}
+.n3_396{display:flex;flex-direction:row;gap:16px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;padding:18px 0px 0px 0px}
+.n3_397{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_398{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#B8B8B4}
+.n3_2{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:1440px;background-color:#F5F5F4}
+.n3_400{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;height:34px;padding:0px 40px 0px 40px;background-color:#252523}
+.n3_401{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_402{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_403{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;height:78px;padding:0px 40px 0px 40px;background-color:#FFFFFF}
+.n3_404{display:flex;flex-direction:row;gap:10px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_405{position:relative;overflow:hidden;width:34px;height:34px;background-image:url('./assets/svg/3_405-20261202_114313593.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_406{width:34px;height:34px;background-color:#E8622A;border-radius:8px}
+.n3_407{width:10px;height:11px;background-color:#FFFFFF}
+.n3_408{width:5px;height:14px;background-color:#FFFFFF}
+.n3_409{width:18px;height:0px;border:1px solid #FFFFFF}
+.n3_410{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:22px;font-weight:700;color:#1C1C1A}
+.n3_411{display:flex;flex-direction:row;gap:30px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_412{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_413{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:500;color:#E8622A}
+.n3_414{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_415{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_416{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_417{display:flex;flex-direction:row;gap:20px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_418{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#4A4A46}
+.n3_419{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:11px 18px 11px 18px;background-color:#E8622A;border-radius:6px}
+.n3_420{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#FFFFFF}
+.n3_421{position:relative;overflow:hidden;width:100%;height:1px;background-color:#E4E3E0}
+.n3_422{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;padding:14px 40px 14px 40px;background-color:#FFFFFF}
+.n3_423{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_424{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#C8C8C3}
+.n3_425{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_426{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#C8C8C3}
+.n3_427{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E8622A}
+.n3_428{display:flex;flex-direction:column;gap:14px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:24px 40px 24px 40px;background-color:#FFFFFF}
+.n3_429{display:flex;flex-direction:row;gap:12px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;height:60px;padding:0px 10px 0px 18px;background-color:#FAFAF9;border:1px solid #DBDBD9;border-radius:8px}
+.n3_430{position:relative;overflow:hidden;width:20px;height:20px;background-image:url('./assets/svg/3_430-20261202_114313629.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_431{width:11.8px;height:11.8px;border:1px solid #8A8A85}
+.n3_432{width:4.2px;height:4.2px;border:1px solid #8A8A85}
+.n3_433{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:400;width:100%;color:#1C1C1A}
+.n3_434{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:5px 9px 5px 9px;background-color:#FBF0EA;border-radius:4px}
+.n3_435{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#C65124}
+.n3_436{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:110px;height:44px;background-color:#E8622A;border-radius:6px}
+.n3_437{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#FFFFFF}
+.n3_438{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%}
+.n3_439{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_440{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#5A5A56}
+.n3_441{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#5A5A56}
+.n3_442{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#5A5A56}
+.n3_443{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#5A5A56}
+.n3_444{display:flex;flex-direction:row;gap:18px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;padding:16px 40px 16px 40px;background-color:#F5F1EE}
+.n3_445{position:relative;overflow:hidden;width:22px;height:22px;background-image:url('./assets/svg/3_445-20261202_114313667.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_446{width:14.8px;height:14.8px;background-color:#E8622A}
+.n3_447{width:4px;height:4px;background-color:#F2A17C}
+.n3_448{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;line-height:21px;width:100%;color:#4A4A46}
+.n3_449{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#C65124}
+.n3_450{display:flex;flex-direction:row;gap:24px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:24px 40px 40px 40px;background-color:#F5F5F4}
+.n3_451{display:flex;flex-direction:column;gap:18px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:250px;padding:18px 18px 18px 18px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:9px}
+.n3_452{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_453{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:500;color:#1C1C1A}
+.n3_454{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E8622A}
+.n3_455{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_456{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#1C1C1A}
+.n3_457{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#C65124}
+.n3_458{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_459{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_460{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_461{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_462{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#1C1C1A}
+.n3_463{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_464{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_465{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_466{display:flex;flex-direction:column;gap:9px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_467{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#1C1C1A}
+.n3_468{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#C65124}
+.n3_469{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_470{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_471{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_472{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_473{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#4A4A46}
+.n3_474{display:flex;flex-direction:row;gap:14px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_475{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#C65124}
+.n3_476{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_477{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_478{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_479{display:flex;flex-direction:row;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:16px 16px 16px 16px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:9px}
+.n3_480{position:relative;overflow:hidden;width:120px;height:120px;background-image:url('./assets/images/3_480-20261202_114314720.png');background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:6px}
+.n3_481{display:flex;flex-direction:column;gap:8px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_482{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_483{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_484{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#FBF0EA;border-radius:4px}
+.n3_485{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#C65124}
+.n3_486{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_487{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_488{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:20px;padding:3px 7px 3px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_489{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#2E7D5B}
+.n3_490{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:19px;padding:3px 7px 3px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_491{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_492{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:3px 7px 3px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_493{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_494{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_495{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#E8622A}
+.n3_496{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E8622A}
+.n3_497{display:flex;flex-direction:row;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:16px 16px 16px 16px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:9px}
+.n3_498{position:relative;overflow:hidden;width:120px;height:120px;background-image:url('./assets/images/3_498-20261202_114314765.png');background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:6px}
+.n3_499{display:flex;flex-direction:column;gap:8px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_500{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_501{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_502{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#FBF0EA;border-radius:4px}
+.n3_503{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#C65124}
+.n3_504{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_505{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_506{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:20px;padding:3px 7px 3px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_507{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#2E7D5B}
+.n3_508{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:19px;padding:3px 7px 3px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_509{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_510{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:3px 7px 3px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_511{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_512{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_513{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#E8622A}
+.n3_514{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E8622A}
+.n3_515{display:flex;flex-direction:row;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:16px 16px 16px 16px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:9px}
+.n3_516{position:relative;overflow:hidden;width:120px;height:120px;background-image:url('./assets/images/3_516-20261202_114314826.png');background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:6px}
+.n3_517{display:flex;flex-direction:column;gap:8px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_518{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_519{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#1C1C1A}
+.n3_520{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:4px 8px 4px 8px;background-color:#FBF0EA;border-radius:4px}
+.n3_521{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#C65124}
+.n3_522{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_523{display:flex;flex-direction:row;flex-wrap:wrap;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_524{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:20px;padding:3px 7px 3px 7px;background-color:#E8F0EB;border-radius:3px}
+.n3_525{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#2E7D5B}
+.n3_526{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;height:19px;padding:3px 7px 3px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_527{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_528{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:3px 7px 3px 7px;background-color:#F5F5F3;border-radius:3px}
+.n3_529{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_530{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_531{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:500;color:#E8622A}
+.n3_532{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E8622A}
+.n3_533{display:flex;flex-direction:row;gap:8px;justify-content:center;align-items:center;overflow:hidden;width:100%;padding:16px 0px 16px 0px}
+.n3_534{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:7px 12px 7px 12px;background-color:#FFFFFF;border:1px solid #E0E0DE;border-radius:5px}
+.n3_535{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_536{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:7px 13px 7px 13px;background-color:#E8622A;border-radius:5px}
+.n3_537{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:500;color:#FFFFFF}
+.n3_538{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:7px 13px 7px 13px;background-color:#FFFFFF;border-radius:5px}
+.n3_539{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_540{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:7px 13px 7px 13px;background-color:#FFFFFF;border-radius:5px}
+.n3_541{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#6B6B66}
+.n3_542{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:7px 12px 7px 12px;background-color:#FFFFFF;border:1px solid #E0E0DE;border-radius:5px}
+.n3_543{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_3{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:1440px;background-color:#F5F5F4}
+.n3_544{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;height:34px;padding:0px 40px 0px 40px;background-color:#252523}
+.n3_545{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_546{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_547{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%;height:78px;padding:0px 40px 0px 40px;background-color:#FFFFFF}
+.n3_548{display:flex;flex-direction:row;gap:10px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_549{position:relative;overflow:hidden;width:34px;height:34px;background-image:url('./assets/svg/3_549-20261202_114313703.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_550{width:34px;height:34px;background-color:#E8622A;border-radius:8px}
+.n3_551{width:10px;height:11px;background-color:#FFFFFF}
+.n3_552{width:5px;height:14px;background-color:#FFFFFF}
+.n3_553{width:18px;height:0px;border:1px solid #FFFFFF}
+.n3_554{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:22px;font-weight:700;color:#1C1C1A}
+.n3_555{display:flex;flex-direction:row;gap:30px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_556{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_557{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_558{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_559{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_560{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:400;color:#4A4A46}
+.n3_561{display:flex;flex-direction:row;gap:20px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_562{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:400;color:#4A4A46}
+.n3_563{display:flex;flex-direction:row;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;padding:11px 18px 11px 18px;background-color:#E8622A;border-radius:6px}
+.n3_564{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#FFFFFF}
+.n3_565{position:relative;overflow:hidden;width:100%;height:1px;background-color:#E4E3E0}
+.n3_566{display:flex;flex-direction:row;gap:8px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%;padding:14px 40px 14px 40px;background-color:#FFFFFF}
+.n3_567{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_568{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#C8C8C3}
+.n3_569{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_570{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#C8C8C3}
+.n3_571{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_572{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:11px;font-weight:400;color:#C8C8C3}
+.n3_573{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#E8622A}
+.n3_574{display:flex;flex-direction:row;gap:32px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:32px 40px 32px 40px;background-color:#FFFFFF}
+.n3_575{display:flex;flex-direction:column;gap:14px;justify-content:flex-start;align-items:flex-start;flex:1 1 0%;min-width:0;overflow:hidden;width:100%}
+.n3_576{display:flex;flex-direction:row;gap:12px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%}
+.n3_577{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:26px;font-weight:700;color:#1C1C1A}
+.n3_578{display:flex;flex-direction:row;gap:5px;justify-content:flex-start;align-items:center;overflow:hidden;padding:5px 9px 5px 9px;background-color:#E8F0EB;border-radius:4px}
+.n3_579{position:relative;overflow:hidden;width:13px;height:13px;background-image:url('./assets/svg/3_579-20261202_114313738.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_580{width:8px;height:5.2px;border:1px solid #2E7D5B}
+.n3_581{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:500;color:#2E7D5B}
+.n3_582{display:flex;flex-direction:row;gap:7px;justify-content:flex-start;align-items:center;overflow:hidden}
+.n3_583{position:relative;overflow:hidden;width:14px;height:14px;background-image:url('./assets/svg/3_583-20261202_114313829.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_584{width:8px;height:10.5px;border:1px solid #8A8A85}
+.n3_585{width:3.2px;height:3.2px;background-color:#8A8A85}
+.n3_586{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#6B6B66}
+.n3_587{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;line-height:21px;width:720px;color:#6B6B66}
+.n3_588{display:flex;flex-direction:row;gap:28px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:16px 0px 0px 0px}
+.n3_589{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_590{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:#1C1C1A}
+.n3_591{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#9A9A95}
+.n3_592{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_593{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:#1C1C1A}
+.n3_594{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#9A9A95}
+.n3_595{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_596{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:#1C1C1A}
+.n3_597{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#9A9A95}
+.n3_598{display:flex;flex-direction:column;gap:4px;justify-content:flex-start;align-items:flex-start;overflow:hidden}
+.n3_599{margin:0;white-space:pre-line;word-break:break-word;font-family:Geist,'Inter','Noto Sans SC',sans-serif;font-size:16px;font-weight:700;color:#1C1C1A}
+.n3_600{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#9A9A95}
+.n3_601{display:flex;flex-direction:column;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:300px;padding:20px 20px 20px 20px;background-color:#252523;border-radius:10px}
+.n3_602{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:15px;font-weight:500;color:#F5F5F2}
+.n3_603{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#B8B8B4}
+.n3_604{display:flex;flex-direction:row;gap:0px;justify-content:center;align-items:center;overflow:hidden;width:100%;height:44px;background-color:#E8622A;border-radius:6px}
+.n3_605{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:14px;font-weight:500;color:#FFFFFF}
+.n3_606{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;text-align:center;width:100%;color:#8A8A85}
+.n3_607{display:flex;flex-direction:column;gap:14px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:28px 40px 28px 40px;background-color:#F5F5F4}
+.n3_608{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:16px;font-weight:500;color:#1C1C1A}
+.n3_609{display:flex;flex-direction:row;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_610{position:relative;overflow:hidden;width:440px;height:230px;background-image:url('./assets/images/3_610-20261202_114314993.png');background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:8px}
+.n3_611{position:relative;overflow:hidden;width:440px;height:230px;background-image:url('./assets/images/3_611-20261202_114315068.png');background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:8px}
+.n3_612{position:relative;overflow:hidden;width:440px;height:230px;background-image:url('./assets/images/3_612-20261202_114313442.png');background-repeat:no-repeat;background-size:cover;background-position:center;border-radius:8px}
+.n3_613{display:flex;flex-direction:column;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:28px 40px 28px 40px;background-color:#FFFFFF}
+.n3_614{display:flex;flex-direction:row;gap:0px;justify-content:space-between;align-items:center;overflow:hidden;width:100%}
+.n3_615{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:16px;font-weight:500;color:#1C1C1A}
+.n3_616{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;color:#E8622A}
+.n3_617{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_618{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:225px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_619{position:relative;overflow:hidden;width:100%;height:160px;background-image:url('./assets/images/3_619-20261202_114313536.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_620{display:flex;flex-direction:column;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:12px 12px 12px 12px}
+.n3_621{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;width:100%;color:#1C1C1A}
+.n3_622{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_623{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:225px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_624{position:relative;overflow:hidden;width:100%;height:160px;background-image:url('./assets/images/3_624-20261202_114313633.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_625{display:flex;flex-direction:column;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:12px 12px 12px 12px}
+.n3_626{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;width:100%;color:#1C1C1A}
+.n3_627{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_628{display:flex;flex-direction:column;gap:0px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;background-color:#FFFFFF;border:1px solid #E5E5E3;border-radius:8px}
+.n3_629{position:relative;overflow:hidden;width:100%;height:160px;background-image:url('./assets/images/3_629-20261202_114313817.png');background-repeat:no-repeat;background-size:cover;background-position:center}
+.n3_630{display:flex;flex-direction:column;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:12px 12px 12px 12px}
+.n3_631{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:12px;font-weight:400;width:100%;color:#1C1C1A}
+.n3_632{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#E8622A}
+.n3_633{display:flex;flex-direction:column;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:28px 40px 28px 40px;background-color:#F5F5F4}
+.n3_634{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:16px;font-weight:500;color:#1C1C1A}
+.n3_635{display:flex;flex-direction:row;flex-wrap:wrap;gap:12px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%}
+.n3_636{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:69px;padding:14px 14px 14px 14px;background-color:#FFFFFF;border-radius:8px}
+.n3_637{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_638{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_639{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:69px;padding:14px 14px 14px 14px;background-color:#FFFFFF;border-radius:8px}
+.n3_640{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_641{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_642{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;height:69px;padding:14px 14px 14px 14px;background-color:#FFFFFF;border-radius:8px}
+.n3_643{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_644{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_645{display:flex;flex-direction:column;gap:6px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:320px;padding:14px 14px 14px 14px;background-color:#FFFFFF;border-radius:8px}
+.n3_646{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:13px;font-weight:500;color:#1C1C1A}
+.n3_647{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_648{display:flex;flex-direction:column;gap:14px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:28px 40px 28px 40px;background-color:#FFFFFF}
+.n3_649{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:16px;font-weight:500;color:#1C1C1A}
+.n3_650{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#9A9A95}
+.n3_651{display:flex;flex-direction:column;gap:5px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:16px 18px 16px 18px;background-color:#252523;border-radius:8px}
+.n3_652{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:11px;font-weight:400;color:#F2A17C}
+.n3_653{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:11px;font-weight:400;color:#B8B8B4}
+.n3_654{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:11px;font-weight:400;color:#B8B8B4}
+.n3_655{margin:0;white-space:pre-line;word-break:break-word;font-family:'Geist Mono','SFMono-Regular',Consolas,monospace;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_656{display:flex;flex-direction:column;gap:16px;justify-content:flex-start;align-items:flex-start;overflow:hidden;width:100%;padding:28px 40px 24px 40px;background-color:#252523}
+.n3_657{display:flex;flex-direction:row;gap:9px;justify-content:flex-start;align-items:center;overflow:hidden;width:100%}
+.n3_658{position:relative;overflow:hidden;width:26px;height:26px;background-image:url('./assets/svg/3_658-20261202_114313871.svg');background-repeat:no-repeat;background-size:100% 100%;background-position:center}
+.n3_659{width:26px;height:26px;background-color:#E8622A;border-radius:7px}
+.n3_660{width:9px;height:9px;background-color:#FFFFFF}
+.n3_661{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:17px;font-weight:700;color:#F5F5F2}
+.n3_662{position:relative;overflow:hidden;width:100%;height:1px;background-color:#3A3834}
+.n3_663{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:11px;font-weight:400;color:#8A8A85}
+.n3_664{margin:0;white-space:pre-line;word-break:break-word;font-family:'Noto Sans SC','PingFang SC','Microsoft YaHei',sans-serif;font-size:10px;font-weight:400;color:#6B6B66}
+.n3_10{position:absolute;left:0px;top:0px}
+.n3_11{position:absolute;left:8px;top:11px}
+.n3_12{position:absolute;left:21px;top:8px}
+.n3_13{position:absolute;left:8px;top:25px}
+.n3_35{position:absolute;left:2.7px;top:2.7px}
+.n3_36{position:absolute;left:13px;top:13px}
+.n3_40{position:absolute;left:1.5px;top:0.8px}
+.n3_58{position:absolute;left:2px;top:1px}
+.n3_59{position:absolute;left:11.8px;top:11.2px}
+.n3_78{position:absolute;left:0px;top:0px}
+.n3_85{position:absolute;left:0px;top:0px}
+.n3_92{position:absolute;left:0px;top:0px}
+.n3_125{position:absolute;left:4px;top:5px}
+.n3_126{position:absolute;left:6.5px;top:17.5px}
+.n3_127{position:absolute;left:12.5px;top:17.5px}
+.n3_128{position:absolute;left:11px;top:2.5px}
+.n3_143{position:absolute;left:6.029px;top:3px}
+.n3_144{position:absolute;left:8px;top:12px}
+.n3_159{position:absolute;left:4px;top:4px}
+.n3_160{position:absolute;left:3px;top:15px}
+.n3_175{position:absolute;left:3px;top:5px}
+.n3_190{position:absolute;left:4px;top:4px}
+.n3_191{position:absolute;left:4px;top:4px}
+.n3_206{position:absolute;left:5px;top:3px}
+.n3_207{position:absolute;left:8px;top:3px}
+.n3_228{position:absolute;left:12px;top:12px}
+.n3_242{position:absolute;left:12px;top:12px}
+.n3_254{position:absolute;left:12px;top:12px}
+.n3_266{position:absolute;left:12px;top:12px}
+.n3_347{position:absolute;left:3px;top:3px}
+.n3_348{position:absolute;left:6px;top:9px}
+.n3_354{position:absolute;left:3px;top:5px}
+.n3_360{position:absolute;left:3px;top:3px}
+.n3_361{position:absolute;left:3px;top:3px}
+.n3_367{position:absolute;left:3px;top:2px}
+.n3_375{position:absolute;left:0px;top:0px}
+.n3_376{position:absolute;left:6px;top:8.5px}
+.n3_377{position:absolute;left:18px;top:6px}
+.n3_406{position:absolute;left:0px;top:0px}
+.n3_407{position:absolute;left:8px;top:11px}
+.n3_408{position:absolute;left:21px;top:8px}
+.n3_409{position:absolute;left:8px;top:25px}
+.n3_431{position:absolute;left:2.7px;top:2.7px}
+.n3_432{position:absolute;left:13px;top:13px}
+.n3_446{position:absolute;left:3.6px;top:2px}
+.n3_447{position:absolute;left:16px;top:15px}
+.n3_550{position:absolute;left:0px;top:0px}
+.n3_551{position:absolute;left:8px;top:11px}
+.n3_552{position:absolute;left:21px;top:8px}
+.n3_553{position:absolute;left:8px;top:25px}
+.n3_580{position:absolute;left:2.5px;top:3.8px}
+.n3_584{position:absolute;left:3px;top:2px}
+.n3_585{position:absolute;left:5.4px;top:4.2px}
+.n3_659{position:absolute;left:0px;top:0px}
+.n3_660{position:absolute;left:6px;top:8px}
+</style>
+</head>
+<body>
+<main id="stage">
+<section class="page page-home" id="page-home" aria-label="home"><div class="n3_4"><div class="n3_5">潮厂直连 · 广东潮汕源头工厂直采平台</div><div class="n3_6">商家入驻    |    帮助中心    |    手机端</div></div><div class="n3_7"><div class="n3_8"><div class="n3_9"></div><div class="n3_14">潮厂直连</div></div><div class="n3_15"><div class="n3_16" data-nav="home" data-tip="导航-首页">首页</div><div class="n3_17" data-nav="search" data-tip="导航-找工厂">找工厂</div><div class="n3_18">找产品</div><div class="n3_19">潮汕产业带</div><div class="n3_20" data-nav="search" data-tip="导航-AI找厂">AI 找厂</div></div><div class="n3_21"><div class="n3_22">登录 / 注册</div><div class="n3_23"><div class="n3_24">发布采购需求</div></div></div></div><div class="n3_25"></div><div class="n3_26"><div class="n3_27"><div class="n3_28"><div class="n3_29"></div><div class="n3_30">AI 找厂 · 已收录 2,847 家潮汕验厂工厂</div></div><div class="n3_31">找潮汕源头厂，
+一句话就够了</div><div class="n3_32">用大白话描述你要找的产品、材质或工艺，AI 直接匹配汕头、潮州、揭阳的验厂工厂——跳过中间商，看见真实产能。</div><div class="n3_33"><div class="n3_34"></div><div class="n3_37" data-search-input="1" contenteditable="true" spellcheck="false" data-tip="搜索占位文案">例如：找潮州做 316 不锈钢保温杯、可 OEM、起订 500 以内的工厂</div><div class="n3_38"><div class="n3_39"></div><div class="n3_41">AI 语义</div></div><div class="n3_42" data-nav="search" data-tip="AI 找厂按钮"><div class="n3_43">AI 找厂</div></div></div><div class="n3_44"><div class="n3_45">热门搜索</div><div class="n3_46" data-action="hot" data-tip="热搜-澄海玩具"><div class="n3_47">澄海玩具</div></div><div class="n3_48" data-action="hot" data-tip="热搜-潮州陶瓷"><div class="n3_49">潮州陶瓷</div></div><div class="n3_50" data-action="hot" data-tip="热搜-揭阳五金"><div class="n3_51">揭阳五金</div></div><div class="n3_52" data-action="hot" data-tip="热搜-汕头内衣"><div class="n3_53">汕头内衣</div></div></div></div><div class="n3_54"><div class="n3_55"><div class="n3_56"><div class="n3_57"></div><div class="n3_60">AI 语义解析</div></div><div class="n3_61">0.8s</div></div><div class="n3_62">「316 不锈钢保温杯 · 可 OEM · 起订 ≤ 500」</div><div class="n3_63"><div class="n3_64"><div class="n3_65">品类 / 保温杯</div></div><div class="n3_66"><div class="n3_67">材质 / 316 钢</div></div><div class="n3_68"><div class="n3_69">工艺 / OEM</div></div><div class="n3_70"><div class="n3_71">地域 / 潮汕</div></div></div><div class="n3_72"></div><div class="n3_73"><div class="n3_74">匹配到 3 家源头厂</div><div class="n3_75">查看全部 →</div></div><div class="n3_76"><div class="n3_77"><div class="n3_78">1</div></div><div class="n3_79"><div class="n3_80">潮州市潮安区鑫源不锈钢制品厂</div><div class="n3_81">潮州 · 潮安  |  12 年  |  验厂通过  |  起订 300</div></div><div class="n3_82">98%</div></div><div class="n3_83"><div class="n3_84"><div class="n3_85">2</div></div><div class="n3_86"><div class="n3_87">揭阳市榕城区华兴金属制品有限公司</div><div class="n3_88">揭阳 · 榕城  |  8 年  |  深度认证  |  起订 500</div></div><div class="n3_89">94%</div></div><div class="n3_90"><div class="n3_91"><div class="n3_92">3</div></div><div class="n3_93"><div class="n3_94">汕头市金平区永盛实业有限公司</div><div class="n3_95">汕头 · 金平  |  15 年  |  验厂通过  |  起订 400</div></div><div class="n3_96">91%</div></div></div></div><div class="n3_97"><div class="n3_98"><div class="n3_99">2,847</div><div class="n3_100">已认证源头工厂</div></div><div class="n3_101"><div class="n3_102">12</div><div class="n3_103">潮汕特色产业带</div></div><div class="n3_104"><div class="n3_105">6.3万+</div><div class="n3_106">累计采购商</div></div><div class="n3_107"><div class="n3_108">100%</div><div class="n3_109">实地验厂覆盖</div></div><div class="n3_110"><div class="n3_111">2.4h</div><div class="n3_112">平均响应时长</div></div></div><div class="n3_113"><div class="n3_114"><div class="n3_115"><div class="n3_116">INDUSTRY BELTS</div><div class="n3_117">按产业带找厂，快速锁定原产地</div><div class="n3_118">覆盖汕头、潮州、揭阳三市，一镇一品，直达产业集群</div></div><div class="n3_119">查看全部 12 个产业带  →</div></div><div class="n3_120"><div class="n3_121"><div class="n3_122"><div class="n3_123"><div class="n3_124"></div></div><div class="n3_129">486 家</div></div><div class="n3_130">澄海玩具礼品产业带</div><div class="n3_131">汕头澄海 · 全球玩具礼品制造基地</div><div class="n3_132"><div class="n3_133"><div class="n3_134">玩具</div></div><div class="n3_135"><div class="n3_136">礼品</div></div><div class="n3_137"><div class="n3_138">潮玩</div></div></div></div><div class="n3_139"><div class="n3_140"><div class="n3_141"><div class="n3_142"></div></div><div class="n3_145">392 家</div></div><div class="n3_146">潮州陶瓷卫浴产业带</div><div class="n3_147">潮州湘桥 · 中国瓷都核心产区</div><div class="n3_148"><div class="n3_149"><div class="n3_150">日用瓷</div></div><div class="n3_151"><div class="n3_152">卫浴</div></div><div class="n3_153"><div class="n3_154">工艺瓷</div></div></div></div><div class="n3_155"><div class="n3_156"><div class="n3_157"><div class="n3_158"></div></div><div class="n3_161">518 家</div></div><div class="n3_162">揭阳五金不锈钢产业带</div><div class="n3_163">揭阳榕城 · 五金制品集群高地</div><div class="n3_164"><div class="n3_165"><div class="n3_166">不锈钢</div></div><div class="n3_167"><div class="n3_168">厨具</div></div><div class="n3_169"><div class="n3_170">门窗</div></div></div></div><div class="n3_171"><div class="n3_172"><div class="n3_173"><div class="n3_174"></div></div><div class="n3_176">341 家</div></div><div class="n3_177">汕头内衣家居服产业带</div><div class="n3_178">汕头金平 · 内衣家居服产业集群</div><div class="n3_179"><div class="n3_180"><div class="n3_181">内衣</div></div><div class="n3_182"><div class="n3_183">家居服</div></div><div class="n3_184"><div class="n3_185">泳装</div></div></div></div><div class="n3_186"><div class="n3_187"><div class="n3_188"><div class="n3_189"></div></div><div class="n3_192">267 家</div></div><div class="n3_193">潮阳纺织面料产业带</div><div class="n3_194">汕头潮阳 · 针织面料集散中心</div><div class="n3_195"><div class="n3_196"><div class="n3_197">针织</div></div><div class="n3_198"><div class="n3_199">蕾丝</div></div><div class="n3_200"><div class="n3_201">辅料</div></div></div></div><div class="n3_202"><div class="n3_203"><div class="n3_204"><div class="n3_205"></div></div><div class="n3_208">229 家</div></div><div class="n3_209">饶平食品加工产业带</div><div class="n3_210">潮州饶平 · 休闲食品加工基地</div><div class="n3_211"><div class="n3_212"><div class="n3_213">肉制品</div></div><div class="n3_214"><div class="n3_215">茶叶</div></div><div class="n3_216"><div class="n3_217">海产</div></div></div></div></div></div><div class="n3_218"><div class="n3_219"><div class="n3_220"><div class="n3_221">VERIFIED FACTORIES</div><div class="n3_222">实地验厂，只展示真实的源头工厂</div><div class="n3_223">营业执照、车间实拍、产能设备三重核验，拒绝贸易商冒充</div></div><div class="n3_224" data-nav="search" data-tip="查看更多工厂">查看更多工厂  →</div></div><div class="n3_225"><div class="n3_226" data-nav="detail" data-tip="工厂卡-鑫源"><div class="n3_227"><div class="n3_228"><div class="n3_229">深度验厂</div></div></div><div class="n3_230"><div class="n3_231">潮州市潮安区鑫源不锈钢制品厂</div><div class="n3_232">潮州潮安 · 12 年 · 1.8万㎡ 厂房 · 316 不锈钢</div><div class="n3_233"><div class="n3_234"><div class="n3_235">ISO 9001</div></div><div class="n3_236"><div class="n3_237">食品级认证</div></div><div class="n3_238"><div class="n3_239">可 OEM/ODM</div></div></div></div></div><div class="n3_240" data-nav="detail" data-tip="工厂卡-华兴"><div class="n3_241"><div class="n3_242"><div class="n3_243">深度验厂</div></div></div><div class="n3_244"><div class="n3_245">揭阳市榕城区华兴金属制品有限公司</div><div class="n3_246">揭阳榕城 · 8 年 · 1.2万㎡ 厂房 · 五金加工</div><div class="n3_247"><div class="n3_248"><div class="n3_249">ISO 14001</div></div><div class="n3_250"><div class="n3_251">自有模具车间</div></div></div></div></div><div class="n3_252" data-nav="detail" data-tip="工厂卡-永盛"><div class="n3_253"><div class="n3_254"><div class="n3_255">验厂通过</div></div></div><div class="n3_256"><div class="n3_257">汕头市金平区永盛实业有限公司</div><div class="n3_258">汕头金平 · 15 年 · 2.4万㎡ 厂房 · 家居用品</div><div class="n3_259"><div class="n3_260"><div class="n3_261">BSCI</div></div><div class="n3_262"><div class="n3_263">出口经验</div></div></div></div></div><div class="n3_264"><div class="n3_265"><div class="n3_266"><div class="n3_267">验厂通过</div></div></div><div class="n3_268"><div class="n3_269">汕头市澄海区ensa玩具有限公司</div><div class="n3_270">汕头澄海 · 10 年 · 9,600㎡ 厂房 · 玩具礼品</div><div class="n3_271"><div class="n3_272"><div class="n3_273">3C 认证</div></div><div class="n3_274"><div class="n3_275">支持贴牌</div></div></div></div></div></div><div class="n3_276"><div class="n3_277">验厂 4 步</div><div class="n3_278">01 资质审核</div><div class="n3_279">02 实地走访</div><div class="n3_280">03 产能核验</div><div class="n3_281">04 持续复查</div></div></div><div class="n3_282"><div class="n3_283"><div class="n3_284"><div class="n3_285">HOT PRODUCTS</div><div class="n3_286">源头热销，一手价格</div><div class="n3_287">工厂直发，价格透明，支持小批量试单</div></div><div class="n3_288">查看全部产品  →</div></div><div class="n3_289"><div class="n3_290"><div class="n3_291"></div><div class="n3_292"><div class="n3_293">316 不锈钢真空保温杯 500ml 定制 logo</div><div class="n3_294"><div class="n3_295">¥28.50</div><div class="n3_296">起订 300</div></div><div class="n3_297">鑫源不锈钢 · 潮州</div></div></div><div class="n3_298"><div class="n3_299"></div><div class="n3_300"><div class="n3_301">日式釉下彩陶瓷碗 家用饭碗套装</div><div class="n3_302"><div class="n3_303">¥12.80</div><div class="n3_304">起订 500</div></div><div class="n3_305">潮艺陶瓷 · 潮州</div></div></div><div class="n3_306"><div class="n3_307"></div><div class="n3_308"><div class="n3_309">澄海合金车模玩具 儿童盲盒批发</div><div class="n3_310"><div class="n3_311">¥8.60</div><div class="n3_312">起订 1000</div></div><div class="n3_313">ensa玩具 · 汕头</div></div></div><div class="n3_314"><div class="n3_315"></div><div class="n3_316"><div class="n3_317">三层复合底不锈钢炒锅 无涂层家用</div><div class="n3_318"><div class="n3_319">¥46.00</div><div class="n3_320">起订 200</div></div><div class="n3_321">华兴金属 · 揭阳</div></div></div><div class="n3_322"><div class="n3_323"></div><div class="n3_324"><div class="n3_325">无钢圈无痕内衣 一片式舒适文胸</div><div class="n3_326"><div class="n3_327">¥19.90</div><div class="n3_328">起订 500</div></div><div class="n3_329">雅丽服饰 · 汕头</div></div></div><div class="n3_330"><div class="n3_331"></div><div class="n3_332"><div class="n3_333">一体式陶瓷洗手盆 浴室柜台盆批发</div><div class="n3_334"><div class="n3_335">¥128.00</div><div class="n3_336">起订 100</div></div><div class="n3_337">潮艺陶瓷 · 潮州</div></div></div></div></div><div class="n3_338"><div class="n3_339"><div class="n3_340">SEO / GEO ENGINEERING</div><div class="n3_341">为搜索引擎与大模型同时优化</div><div class="n3_342">从站点架构到结构化数据，让百度、Google 与 AI 大模型都能读懂你的工厂</div></div><div class="n3_343"><div class="n3_344"><div class="n3_345"><div class="n3_346"></div></div><div class="n3_349">JSON-LD 结构化数据</div><div class="n3_350">Organization / LocalBusiness / Product / BreadcrumbList 全量标注，工厂信息被搜索引擎与大模型精准识别。</div></div><div class="n3_351"><div class="n3_352"><div class="n3_353"></div></div><div class="n3_355">语义化 URL 与内链拓扑</div><div class="n3_356">/chaozhou/ceramics/xinyuan 三级路径，面包屑 + 相关工厂互链，权重顺着产业带层层传递。</div></div><div class="n3_357"><div class="n3_358"><div class="n3_359"></div></div><div class="n3_362">地域长尾词矩阵</div><div class="n3_363">「汕头澄海玩具批发」「潮州陶瓷厂家」等 12 产业带 × 品类组合页，系统化覆盖搜索意图。</div></div><div class="n3_364"><div class="n3_365"><div class="n3_366"></div></div><div class="n3_368">LLM 可读内容层</div><div class="n3_369">独立 llms.txt 与 FAQ 语义块，让大模型直接引用工厂档案，在 AI 问答中被优先推荐。</div></div></div></div><div class="n3_370"><div class="n3_371"><div class="n3_372"><div class="n3_373"><div class="n3_374"></div><div class="n3_378">潮厂直连</div></div><div class="n3_379">连接潮汕源头工厂与全国采购商，让一手好货直达买家。实地验厂、AI 找厂、价格透明。</div><div class="n3_380">客服热线  0754-88XX 2660
+邮箱  service@chaochang.com</div></div><div class="n3_381"><div class="n3_382">找货</div><div class="n3_383">源头工厂</div><div class="n3_384">热销产品</div><div class="n3_385">AI 找厂</div></div><div class="n3_386"><div class="n3_387">产业带</div><div class="n3_388">汕头玩具礼品</div><div class="n3_389">潮州陶瓷卫浴</div><div class="n3_390">揭阳五金不锈钢</div></div><div class="n3_391"><div class="n3_392">关于</div><div class="n3_393">关于我们</div><div class="n3_394">商家入驻</div><div class="n3_395">帮助中心</div></div></div><div class="n3_399"></div><div class="n3_396"><div class="n3_397">Copyright 2026 潮厂直连  ·  粤ICP备 XXXXXXXX 号  ·  营业执照已公示</div><div class="n3_398">潮汕源头厂家 | 汕头工厂直供 | 潮州陶瓷批发 | 揭阳不锈钢厂家</div></div></div></section><section class="page page-search" id="page-search" aria-label="search"><div class="n3_400"><div class="n3_401">潮厂直连 · 广东潮汕源头工厂直采平台</div><div class="n3_402">商家入驻    |    帮助中心    |    手机端</div></div><div class="n3_403"><div class="n3_404"><div class="n3_405"></div><div class="n3_410">潮厂直连</div></div><div class="n3_411"><div class="n3_412" data-nav="home" data-tip="导航">首页</div><div class="n3_413" data-nav="search" data-tip="导航">找工厂</div><div class="n3_414" data-nav="search" data-tip="导航">找产品</div><div class="n3_415">潮汕产业带</div><div class="n3_416" data-nav="search" data-tip="导航">AI 找厂</div></div><div class="n3_417"><div class="n3_418">登录 / 注册</div><div class="n3_419"><div class="n3_420">发布采购需求</div></div></div></div><div class="n3_421"></div><div class="n3_422"><div class="n3_423">首页</div><div class="n3_424">/</div><div class="n3_425">找工厂</div><div class="n3_426">/</div><div class="n3_427">316 不锈钢保温杯 源头厂家</div></div><div class="n3_428"><div class="n3_429"><div class="n3_430"></div><div class="n3_433" data-search-input="1" contenteditable="true" spellcheck="false" data-tip="搜索词">316 不锈钢保温杯 可 OEM 起订 500 以内</div><div class="n3_434"><div class="n3_435">AI 语义搜索</div></div><div class="n3_436" data-nav="search" data-tip="搜索按钮"><div class="n3_437">搜索</div></div></div><div class="n3_438"><div class="n3_439">大家还在搜</div><div class="n3_440" data-action="hot" data-tip="词">保温杯定制</div><div class="n3_441" data-action="hot" data-tip="词">真空杯厂家</div><div class="n3_442" data-action="hot" data-tip="词">潮州不锈钢</div><div class="n3_443" data-action="hot" data-tip="词">揭阳厨具批发</div></div></div><div class="n3_444"><div class="n3_445"></div><div class="n3_448">AI 已理解你的需求：正在匹配「潮汕地区 + 316 不锈钢 + OEM 代工 + 小批量」的源头工厂，按匹配度排序，已为你筛出 47 家。</div><div class="n3_449">解析耗时 0.8s</div></div><div class="n3_450"><div class="n3_451"><div class="n3_452"><div class="n3_453">筛选条件</div><div class="n3_454">重置</div></div><div class="n3_455"><div class="n3_456">所在地区</div><div class="n3_457" data-action="toggle" data-tip="选项">全部地区</div><div class="n3_458" data-action="toggle" data-tip="选项">潮州 · 潮安</div><div class="n3_459" data-action="toggle" data-tip="选项">揭阳 · 榕城</div><div class="n3_460" data-action="toggle" data-tip="选项">汕头 · 金平</div></div><div class="n3_461"><div class="n3_462">认证类型</div><div class="n3_463" data-action="toggle" data-tip="选项">深度验厂</div><div class="n3_464" data-action="toggle" data-tip="选项">验厂通过</div><div class="n3_465" data-action="toggle" data-tip="选项">ISO 认证</div></div><div class="n3_466"><div class="n3_467">起订量</div><div class="n3_468" data-action="toggle" data-tip="选项">500 以内</div><div class="n3_469" data-action="toggle" data-tip="选项">500 - 1000</div><div class="n3_470" data-action="toggle" data-tip="选项">1000 以上</div></div></div><div class="n3_471"><div class="n3_472"><div class="n3_473">找到 47 家源头工厂</div><div class="n3_474"><div class="n3_475" data-action="toggle" data-tip="排序项">综合排序</div><div class="n3_476" data-action="toggle" data-tip="排序项">匹配度</div><div class="n3_477" data-action="toggle" data-tip="排序项">成立时间</div><div class="n3_478" data-action="toggle" data-tip="排序项">起订量</div></div></div><div class="n3_479" data-nav="detail" data-tip="结果卡1"><div class="n3_480"></div><div class="n3_481"><div class="n3_482"><div class="n3_483" data-nav="detail" data-tip="工厂名">潮州市潮安区鑫源不锈钢制品厂</div><div class="n3_484"><div class="n3_485">匹配 98%</div></div></div><div class="n3_486">潮州 · 潮安  |  12 年  |  1.8万㎡ 厂房  |  316 不锈钢  |  可 OEM/ODM</div><div class="n3_487"><div class="n3_488"><div class="n3_489">深度验厂</div></div><div class="n3_490"><div class="n3_491">ISO 9001</div></div><div class="n3_492"><div class="n3_493">起订 300</div></div></div><div class="n3_494"><div class="n3_495">参考价 ¥28.50 / 件</div><div class="n3_496" data-nav="detail" data-tip="详情链接">查看工厂详情 →</div></div></div></div><div class="n3_497" data-nav="detail" data-tip="结果卡2"><div class="n3_498"></div><div class="n3_499"><div class="n3_500"><div class="n3_501" data-nav="detail" data-tip="工厂名">揭阳市榕城区华兴金属制品有限公司</div><div class="n3_502"><div class="n3_503">匹配 94%</div></div></div><div class="n3_504">揭阳 · 榕城  |  8 年  |  1.2万㎡ 厂房  |  五金加工  |  自有模具车间</div><div class="n3_505"><div class="n3_506"><div class="n3_507">深度验厂</div></div><div class="n3_508"><div class="n3_509">ISO 14001</div></div><div class="n3_510"><div class="n3_511">起订 500</div></div></div><div class="n3_512"><div class="n3_513">参考价 ¥46.00 / 件</div><div class="n3_514" data-nav="detail" data-tip="详情链接">查看工厂详情 →</div></div></div></div><div class="n3_515" data-nav="detail" data-tip="结果卡3"><div class="n3_516"></div><div class="n3_517"><div class="n3_518"><div class="n3_519" data-nav="detail" data-tip="工厂名">汕头市金平区永盛实业有限公司</div><div class="n3_520"><div class="n3_521">匹配 91%</div></div></div><div class="n3_522">汕头 · 金平  |  15 年  |  2.4万㎡ 厂房  |  家居用品  |  出口经验</div><div class="n3_523"><div class="n3_524"><div class="n3_525">验厂通过</div></div><div class="n3_526"><div class="n3_527">BSCI</div></div><div class="n3_528"><div class="n3_529">起订 400</div></div></div><div class="n3_530"><div class="n3_531">参考价 ¥32.00 / 件</div><div class="n3_532" data-nav="detail" data-tip="详情链接">查看工厂详情 →</div></div></div></div><div class="n3_533"><div class="n3_534" data-action="page" data-tip="上一页"><div class="n3_535">上一页</div></div><div class="n3_536" data-action="page" data-tip="页码1"><div class="n3_537">1</div></div><div class="n3_538" data-action="page" data-tip="页码2"><div class="n3_539">2</div></div><div class="n3_540" data-action="page" data-tip="页码3"><div class="n3_541">3</div></div><div class="n3_542" data-action="page" data-tip="下一页"><div class="n3_543">下一页</div></div></div></div></div></section><section class="page page-detail" id="page-detail" aria-label="detail"><div class="n3_544"><div class="n3_545">潮厂直连 · 广东潮汕源头工厂直采平台</div><div class="n3_546">商家入驻    |    帮助中心    |    手机端</div></div><div class="n3_547"><div class="n3_548"><div class="n3_549"></div><div class="n3_554">潮厂直连</div></div><div class="n3_555"><div class="n3_556" data-nav="home" data-tip="导航">首页</div><div class="n3_557" data-nav="search" data-tip="导航">找工厂</div><div class="n3_558" data-nav="search" data-tip="导航">找产品</div><div class="n3_559">潮汕产业带</div><div class="n3_560" data-nav="search" data-tip="导航">AI 找厂</div></div><div class="n3_561"><div class="n3_562">登录 / 注册</div><div class="n3_563"><div class="n3_564">发布采购需求</div></div></div></div><div class="n3_565"></div><div class="n3_566"><div class="n3_567">首页</div><div class="n3_568">/</div><div class="n3_569">找工厂</div><div class="n3_570">/</div><div class="n3_571">潮州不锈钢</div><div class="n3_572">/</div><div class="n3_573">潮州市潮安区鑫源不锈钢制品厂</div></div><div class="n3_574"><div class="n3_575"><div class="n3_576"><div class="n3_577">潮州市潮安区鑫源不锈钢制品厂</div><div class="n3_578"><div class="n3_579"></div><div class="n3_581">深度验厂</div></div></div><div class="n3_582"><div class="n3_583"></div><div class="n3_586">广东 潮州 潮安区 金石镇 · 不锈钢制品产业园</div></div><div class="n3_587">专注 316 / 304 不锈钢真空保温杯研发生产 12 年，自有 1.8 万㎡ 厂房与 6 条自动化生产线，支持 OEM/ODM 贴牌、来图定制，产品远销欧美与东南亚。</div><div class="n3_588"><div class="n3_589"><div class="n3_590">12 年</div><div class="n3_591">经营年限</div></div><div class="n3_592"><div class="n3_593">1.8万㎡</div><div class="n3_594">厂房面积</div></div><div class="n3_595"><div class="n3_596">6 条</div><div class="n3_597">生产线</div></div><div class="n3_598"><div class="n3_599">2.4h</div><div class="n3_600">平均响应</div></div></div></div><div class="n3_601"><div class="n3_602">对接工厂</div><div class="n3_603">林经理  ·  业务负责人</div><div class="n3_604"><div class="n3_605">立即联系供应商</div></div><div class="n3_606">或拨打电话  0754-88XX 2660</div></div></div><div class="n3_607"><div class="n3_608">车间与生产线实拍</div><div class="n3_609"><div class="n3_610"></div><div class="n3_611"></div><div class="n3_612"></div></div></div><div class="n3_613"><div class="n3_614"><div class="n3_615">主营产品 · 3 款在售</div><div class="n3_616">查看全部产品 →</div></div><div class="n3_617"><div class="n3_618"><div class="n3_619"></div><div class="n3_620"><div class="n3_621">316 不锈钢真空保温杯 500ml 定制</div><div class="n3_622">¥28.50  ·  起订 300</div></div></div><div class="n3_623"><div class="n3_624"></div><div class="n3_625"><div class="n3_626">304 不锈钢焖烧罐 便携保温饭盒</div><div class="n3_627">¥36.00  ·  起订 300</div></div></div><div class="n3_628"><div class="n3_629"></div><div class="n3_630"><div class="n3_631">真空保温壶 家用大容量 1.5L</div><div class="n3_632">¥52.00  ·  起订 200</div></div></div></div></div><div class="n3_633"><div class="n3_634">资质认证与生产能力</div><div class="n3_635"><div class="n3_636"><div class="n3_637">ISO 9001 质量管理体系</div><div class="n3_638">2019 年首次认证，每年复审通过</div></div><div class="n3_639"><div class="n3_640">食品接触级材料认证</div><div class="n3_641">GB 4806 检测合格，可提供报告</div></div><div class="n3_642"><div class="n3_643">BSCI 社会责任验厂</div><div class="n3_644">2023 年通过，支持出口欧美订单</div></div><div class="n3_645"><div class="n3_646">自营进出口权</div><div class="n3_647">支持 FOB / CIF 报关与外汇结算</div></div></div></div><div class="n3_648"><div class="n3_649">本页 SEO / GEO 结构化标注</div><div class="n3_650">以下数据已注入页面 &lt;head&gt;，供搜索引擎与大模型直接读取</div><div class="n3_651"><div class="n3_652">"@type": "LocalBusiness"  ·  "name": "潮州市潮安区鑫源不锈钢制品厂"</div><div class="n3_653">"address": { "addressRegion": "广东", "addressLocality": "潮州", "streetAddress": "潮安区金石镇" }</div><div class="n3_654">"knowsAbout": ["316不锈钢保温杯", "OEM代工", "真空器皿制造"]  ·  "aggregateRating": 4.8</div><div class="n3_655">"breadcrumb": 首页 › 找工厂 › 潮州不锈钢 › 鑫源  ·  canonical + hreflang 已配置</div></div></div><div class="n3_656"><div class="n3_657"><div class="n3_658"></div><div class="n3_661">潮厂直连</div></div><div class="n3_662"></div><div class="n3_663">Copyright 2026 潮厂直连  ·  粤ICP备 XXXXXXXX 号  ·  营业执照已公示</div><div class="n3_664">潮州不锈钢保温杯厂家 | 316真空杯批发 | 潮汕源头工厂直供 | OEM定制</div></div></section>
+</main>
+<script>
+
+const PAGES={home:'page-home',search:'page-search',detail:'page-detail'};
+let current='home';
+function fit(){
+  const el=document.getElementById(PAGES[current]);
+  if(!el)return;
+  el.style.transform='none';
+  const h=el.scrollHeight;
+  const s=Math.min(1,(window.innerWidth-24)/1440);
+  const stage=document.getElementById('stage');
+  stage.style.width=(1440*s)+'px';
+  stage.style.height=(h*s)+'px';
+  el.style.transform='scale('+s+')';
+}
+function show(p){
+  if(!PAGES[p])return;
+  current=p;
+  Object.values(PAGES).forEach(id=>{const el=document.getElementById(id);if(el)el.hidden=(id!==PAGES[p]);});
+  fit();window.scrollTo(0,0);
+}
+document.addEventListener('click',function(e){
+  const nav=e.target.closest('[data-nav]');
+  if(nav){show(nav.getAttribute('data-nav'));return;}
+  const hot=e.target.closest('[data-action="hot"]');
+  if(hot){
+    const q=hot.textContent.trim();
+    document.querySelectorAll('[data-search-input]').forEach(el=>{el.textContent=q;});
+    show('search');return;
+  }
+  const tg=e.target.closest('[data-action="toggle"]');
+  if(tg){tg.classList.toggle('active-filter');return;}
+  const pg=e.target.closest('[data-action="page"]');
+  if(pg){
+    const group=pg.parentElement;
+    group.querySelectorAll('[data-action="page"]').forEach(x=>x.classList.remove('active-page'));
+    pg.classList.add('active-page');return;
+  }
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='1')show('home');
+  if(e.key==='2')show('search');
+  if(e.key==='3')show('detail');
+});
+window.addEventListener('resize',fit);
+document.fonts&&document.fonts.ready.then(fit);
+show('home');
+
+</script>
+</body>
+</html>
