@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>商家入驻 · 源头工厂网</title>
+<meta name="description" content="查看源头工厂网的免费入驻申请资料和审核流程。">
+<link rel="stylesheet" href="../services/services.css">
+<style>
+.join-page{padding-block:clamp(26px,5vw,60px)}
+.join-plans-header{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;margin-bottom:18px}
+.join-plans-header h1{margin:0;font-size:clamp(22px,3vw,30px)}
+.join-plans-header p{margin:6px 0 0;font-size:14px;color:#55534d;line-height:1.6}
+.join-plans-header .join-free-label{margin:0 0 5px;font-weight:700;color:#a64322}
+.join-intake{display:grid;grid-template-columns:minmax(0,2.5fr) minmax(0,1fr);gap:18px;align-items:start}
+.join-form-card,.join-steps{padding:clamp(14px,2.4vw,24px);border-radius:10px;border:1px solid #e7ded5;background:#fff}
+.join-preview-status{margin:0 0 14px;font-size:13px;color:#625349}
+.join-fields{margin:0;border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;min-width:0}
+.join-fields legend{font-weight:700;margin-bottom:12px;padding:0}
+.join-fields label{display:grid;gap:6px;font-size:14px;font-weight:600}
+.join-fields input,.join-fields textarea{box-sizing:border-box;width:100%;border:1px solid #d8d3cc;border-radius:6px;padding:10px;color:#37342e;background:#faf9f6;font:inherit}
+.join-fields input::placeholder,.join-fields textarea::placeholder{color:#625d54}
+.join-field-wide{grid-column:1 / -1}
+.join-fields button{justify-self:start;border:1px solid #d6c5b7;border-radius:6px;background:#efe3d8;color:#705a4d;padding:9px 12px;font:inherit}
+.join-steps{background:#fbf2e9;font-size:14px}
+.join-steps h3{margin:0 0 14px;color:#a64322;font-size:16px}
+.join-steps ol{margin:0;padding-inline-start:1.25em}
+.join-steps li+li{margin-top:12px}
+.join-steps li::marker{color:#a64322;font-weight:700}
+.join-steps li p{margin:3px 0 0;color:#625349;line-height:1.5}
+.join-step-note{border-top:1px solid #eadbcc;margin:14px 0 0;padding-top:12px;color:#625349;line-height:1.5}
+.join-services{margin-top:16px;padding:14px;border:1px solid #e7ded5;border-radius:10px;background:#fff}
+@media(max-width:720px){.join-intake{grid-template-columns:1fr}}
+@media(max-width:460px){.join-fields{grid-template-columns:1fr}}
+</style>
+<link rel="stylesheet" href="../assets/site-typography.css"></head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="../">源头工厂网</a>
+    <nav aria-label="页面导航"><a href="../">首页</a><span aria-current="page">商家入驻</span></nav>
+  </div>
+</header>
+<main class="wrap join-page" aria-labelledby="join-title">
+<header class="join-plans-header">
+<div><p class="join-free-label">免费开始</p><h1 id="join-title">源头工厂入驻申请</h1><p>填写基本资料，提交后由平台审核。带 * 为必填。</p></div>
+
+</header>
+<div class="join-intake">
+<section class="join-form-card" aria-label="企业基本资料">
+<p id="join-preview-status" class="join-preview-status">线上申请尚未开放，以下为表单预览。</p>
+<fieldset class="join-fields" disabled aria-describedby="join-preview-status">
+<legend>企业基本资料</legend>
+<label>企业名称 *<input type="text" placeholder="请输入企业名称" required></label>
+<label>联系人 *<input type="text" placeholder="请输入联系人姓名" required></label>
+<label>所在地址 *<input type="text" placeholder="国家或地区、城市及详细地址" required></label>
+<label>手机号 *<input type="tel" placeholder="手机号用于登录" required></label>
+<label>登录密码 *<input type="password" placeholder="设置至少 8 位密码" required></label>
+<label>确认密码 *<input type="password" placeholder="再次输入密码" required></label>
+<label class="join-field-wide">主营产品 *<textarea rows="3" placeholder="填写主要产品或生产服务" required></textarea></label>
+<button type="button">提交免费申请</button>
+</fieldset>
+</section>
+<aside class="join-steps" aria-labelledby="join-steps-title">
+<h3 id="join-steps-title">提交后会发生什么</h3>
+<ol>
+<li><strong>建立企业账号</strong><p>用手机号和密码登录，查看入驻进度。</p></li>
+<li><strong>完善企业资料</strong><p>入驻审核通过后，可提交企业及产品资料。</p></li>
+<li><strong>审核企业档案</strong><p>经企业授权且通过核验的资料可用于公开展示。</p></li>
+</ol>
+<p class="join-step-note">实地验厂和认证状态以平台核验记录为准。</p>
+</aside>
+</div>
+<p class="join-services"><a href="../services/">查看套餐服务 →</a></p>
+</main>
+</body>
+</html>

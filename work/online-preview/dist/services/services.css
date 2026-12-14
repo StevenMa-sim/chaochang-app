@@ -1,0 +1,56 @@
+:root {
+  color-scheme: light;
+  --paper: #f8f6f0;
+  --ink: #25372e;
+  --muted: #575e55;
+  --accent: #9f4223;
+  --line: #dedbd0;
+  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.65; }
+a { color: inherit; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+.wrap { width: min(1180px, calc(100% - 48px)); margin-inline: auto; }
+.site-header { border-bottom: 1px solid var(--line); background: #fffdf8; }
+.header-row { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 14px; }
+.brand { font-size: 18px; font-weight: 750; text-decoration: none; }
+.header-row nav { display: flex; gap: 16px; font-size: 14px; }
+.header-row nav a { color: var(--muted); }
+.hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: clamp(28px, 5vw, 70px); align-items: center; padding-block: clamp(42px, 7vw, 96px); }
+.eyebrow { margin: 0 0 10px; color: var(--accent); font-size: 14px; font-weight: 750; }
+.hero h1 { margin: 0; font: 750 clamp(30px, 4.7vw, 64px)/1.18 "Songti SC", "Noto Serif CJK SC", "SimSun", serif; }
+.hero-description { color: var(--muted); max-width: 30em; margin: 20px 0 24px; font-size: 16px; line-height: 1.85; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.button { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 9px 15px; border: 1px solid transparent; border-radius: 8px; text-decoration: none; font-size: 14px; font-weight: 650; }
+.primary { background: var(--ink); color: white; }
+.primary:hover { background: #3b5143; }
+.secondary { border-color: #a9ac9f; background: #fffdf8; }
+.secondary:hover { background: #eeeae0; }
+.hero-photo { margin: 0; border-radius: 24px 24px 12px 12px; overflow: hidden; background: #e6e4dc; }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; }
+.hero-photo figcaption { padding: 8px 14px; color: #50564e; font-size: 12px; }
+.paid-section { padding-block: 24px clamp(36px, 6vw, 72px); border-top: 1px solid var(--line); scroll-margin-top: 16px; }
+.plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin-top: 16px; }
+.plan { padding: clamp(18px, 2.5vw, 28px); border: 1px solid var(--line); border-radius: 14px; background: #fffdf8; }
+.featured { border-color: #b96b47; background: #fff4e8; }
+.plan h3 { margin: 0; font-size: 19px; }
+.price { margin: 6px 0 9px; color: var(--accent); font: 650 clamp(32px, 4vw, 51px)/1.15 Georgia, serif; }
+.plan-description { margin: 0; min-height: 3.3em; color: var(--muted); }
+.plan ul { margin: 16px 0 0; padding: 15px 0 0 1.15em; border-top: 1px solid var(--line); font-size: 14px; }
+.plan li + li { margin-top: 12px; }
+.plan li strong, .plan li span { display: block; }
+.plan li span { margin-top: 2px; color: var(--muted); }
+.plan-action { margin-top: 18px; }
+.plan li::marker { color: var(--accent); }
+.terms { margin-top: 20px; padding: 14px 0 0; border-top: 1px solid var(--line); }
+.terms h3 { margin: 0 0 5px; font-size: 15px; }
+.terms p { margin: 0; max-width: 66em; font-size: 14px; color: var(--muted); }
+.footer { padding-block: 18px 32px; border-top: 1px solid var(--line); font-size: 14px; }
+@media (max-width: 680px) {
+  .wrap { width: calc(100% - 32px); }
+  .hero, .plans { grid-template-columns: 1fr; }
+  .hero { gap: 24px; }
+  .hero h1 { font-size: clamp(28px, 7vw, 45px); }
+  .plan-description { min-height: 0; }
+}

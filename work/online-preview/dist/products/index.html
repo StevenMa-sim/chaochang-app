@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>找产品 · 源头工厂网</title>
+<meta name="description" content="按品类浏览产品，按关键词查找相关工厂。">
+<link rel="stylesheet" href="../assets/products.css">
+<link rel="stylesheet" href="../assets/site-typography.css">
+<script src="../assets/products.js" defer></script>
+</head>
+<body>
+<header class="site-header"><div class="wrap header-row">
+<a class="brand" href="../">源头工厂网</a>
+<nav aria-label="网站导航"><a href="../">首页</a><a href="../?find=factories">找工厂</a><a href="./" aria-current="page">找产品</a></nav>
+</div></header>
+<main class="wrap">
+<div class="market-header">
+<h1>找产品</h1>
+<form id="product-search" role="search">
+<input id="product-query" type="search" aria-label="搜索全部品类" placeholder="搜索全部品类，例如：保温杯、毛绒公仔">
+<button type="submit">搜索</button>
+</form>
+</div>
+<div class="market">
+<aside><nav class="catalog" aria-labelledby="catalog-title">
+<h2 id="catalog-title">品类市场</h2>
+<ul><li><button type="button" data-category="apparel" aria-controls="apparel" aria-expanded="false">服饰内衣 · 运动户外</button></li>
+<li><button type="button" data-category="daily" aria-controls="daily" aria-expanded="false">日用百货 · 食品饮料</button></li>
+<li><button type="button" data-category="kids" aria-controls="kids" aria-expanded="false">母婴 · 玩具</button></li>
+<li><button type="button" data-category="accessories" aria-controls="accessories" aria-expanded="false">鞋包 · 配饰</button></li>
+<li><button type="button" data-category="beauty" aria-controls="beauty" aria-expanded="false">美妆 · 日化</button></li>
+<li><button type="button" data-category="digital" aria-controls="digital" aria-expanded="false">数码家电 · 汽车用品</button></li>
+<li><button type="button" data-category="machinery" aria-controls="machinery" aria-expanded="false">机械 · 五金 · 仪表</button></li>
+<li><button type="button" data-category="packaging" aria-controls="packaging" aria-expanded="false">包装 · 办公文教</button></li>
+<li><button type="button" data-category="electrical" aria-controls="electrical" aria-expanded="false">电工 · 安防</button></li>
+<li><button type="button" data-category="lighting" aria-controls="lighting" aria-expanded="false">照明 · 电子</button></li>
+<li><button type="button" data-category="home" aria-controls="home" aria-expanded="false">家装建材 · 家纺家饰</button></li>
+<li><button type="button" data-category="materials" aria-controls="materials" aria-expanded="false">橡塑 · 化工</button></li></ul>
+</nav></aside>
+<div id="product-showcase" class="product-showcase" aria-label="热销产品"><section class="showcase-panel"><h2>生活热选</h2><div class="showcase-cards"><button type="button" class="product-card" data-product="保温杯" data-catalog="daily" data-group="日用百货"><img src="../assets/product-photos/flask.jpg" width="360" height="360" alt="" decoding="async"><span>保温杯</span></button><button type="button" class="product-card" data-product="陶瓷餐具" data-catalog="daily" data-group="日用百货"><img src="../assets/product-photos/bowl.jpg" width="360" height="360" alt="" decoding="async"><span>陶瓷餐具</span></button></div></section><section class="showcase-panel"><h2>玩具与户外</h2><div class="showcase-cards"><button type="button" class="product-card" data-product="毛绒公仔" data-catalog="kids" data-group="玩具"><img src="../assets/product-photos/bear.jpg" width="360" height="360" alt="" decoding="async"><span>毛绒公仔</span></button><button type="button" class="product-card" data-product="冲锋衣" data-catalog="apparel" data-group="运动户外服装"><img src="../assets/product-photos/jacket.jpg" width="360" height="360" alt="" decoding="async"><span>冲锋衣</span></button></div></section><section class="showcase-panel"><h2>工业品精选</h2><div class="showcase-cards"><button type="button" class="product-card" data-product="纸箱" data-catalog="packaging" data-group="纸与布包装"><img src="../assets/product-photos/carton.jpg" width="360" height="360" alt="" decoding="async"><span>纸箱</span></button><button type="button" class="product-card" data-product="电路板" data-catalog="lighting" data-group="电子元器件"><img src="../assets/product-photos/circuit.jpg" width="360" height="360" alt="" decoding="async"><span>电路板</span></button></div></section><section class="showcase-panel"><h2>家居好物</h2><div class="showcase-cards"><button type="button" class="product-card" data-product="毯子" data-catalog="home" data-group="家纺家饰"><img src="../assets/product-photos/blanket.jpg" width="360" height="360" alt="" decoding="async"><span>毯子</span></button><button type="button" class="product-card" data-product="不锈钢锅" data-catalog="daily" data-group="日用百货"><img src="../assets/product-photos/pan.jpg" width="360" height="360" alt="" decoding="async"><span>不锈钢锅</span></button></div></section></div>
+<div class="market-content" id="product-panels" hidden>
+<p id="product-status" role="status" hidden></p>
+<section id="apparel" class="category-view" hidden aria-labelledby="apparel-title">
+<h2 id="apparel-title">服饰内衣 · 运动户外</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>女装</h3>
+<ul><li><button type="button" class="product-term">羊绒大衣</button></li><li><button type="button" class="product-term">短袖T恤</button></li><li><button type="button" class="product-term">连衣裙</button></li><li><button type="button" class="product-term">针织开衫</button></li><li><button type="button" class="product-term">雪纺衫</button></li><li><button type="button" class="product-term">羽绒服</button></li><li><button type="button" class="product-term">卫衣</button></li><li><button type="button" class="product-term">婚纱</button></li></ul>
+</section>
+<section class="product-group">
+<h3>男装</h3>
+<ul><li><button type="button" class="product-term">工装</button></li><li><button type="button" class="product-term">夹克</button></li><li><button type="button" class="product-term">印花T恤</button></li><li><button type="button" class="product-term">牛仔裤</button></li><li><button type="button" class="product-term">文化衫</button></li><li><button type="button" class="product-term">西裤</button></li><li><button type="button" class="product-term">羽绒服</button></li><li><button type="button" class="product-term">毛衣</button></li></ul>
+</section>
+<section class="product-group">
+<h3>内衣</h3>
+<ul><li><button type="button" class="product-term">文胸</button></li><li><button type="button" class="product-term">女士内裤</button></li><li><button type="button" class="product-term">平角内裤</button></li><li><button type="button" class="product-term">运动内衣</button></li><li><button type="button" class="product-term">儿童袜</button></li><li><button type="button" class="product-term">丝袜</button></li><li><button type="button" class="product-term">纯棉睡衣</button></li><li><button type="button" class="product-term">袜子</button></li></ul>
+</section>
+<section class="product-group">
+<h3>运动户外服装</h3>
+<ul><li><button type="button" class="product-term">冲锋衣</button></li><li><button type="button" class="product-term">防晒衣</button></li><li><button type="button" class="product-term">抓绒衣</button></li><li><button type="button" class="product-term">自行车服</button></li><li><button type="button" class="product-term">运动短裤</button></li><li><button type="button" class="product-term">瑜伽服</button></li></ul>
+</section>
+<section class="product-group">
+<h3>运动户外鞋包</h3>
+<ul><li><button type="button" class="product-term">徒步鞋</button></li><li><button type="button" class="product-term">羽毛球鞋</button></li><li><button type="button" class="product-term">足球鞋</button></li><li><button type="button" class="product-term">运动背包</button></li><li><button type="button" class="product-term">防水袋</button></li><li><button type="button" class="product-term">篮球鞋</button></li></ul>
+</section>
+<section class="product-group">
+<h3>运动健身器材</h3>
+<ul><li><button type="button" class="product-term">人造草坪</button></li><li><button type="button" class="product-term">拉力器</button></li><li><button type="button" class="product-term">跳床</button></li><li><button type="button" class="product-term">泡棉滚筒</button></li><li><button type="button" class="product-term">篮球架</button></li><li><button type="button" class="product-term">单杠</button></li></ul>
+</section>
+</div></section>
+<section id="daily" class="category-view" hidden aria-labelledby="daily-title">
+<h2 id="daily-title">日用百货 · 食品饮料</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>工艺品与礼品</h3>
+<ul><li><button type="button" class="product-term">徽章</button></li><li><button type="button" class="product-term">钥匙扣</button></li><li><button type="button" class="product-term">相框</button></li><li><button type="button" class="product-term">气球</button></li><li><button type="button" class="product-term">沙漏</button></li><li><button type="button" class="product-term">装饰品</button></li><li><button type="button" class="product-term">生日蜡烛</button></li></ul>
+</section>
+<section class="product-group">
+<h3>日用百货</h3>
+<ul><li><button type="button" class="product-term">玻璃杯</button></li><li><button type="button" class="product-term">保温杯</button></li><li><button type="button" class="product-term">饭盒</button></li><li><button type="button" class="product-term">置物架</button></li><li><button type="button" class="product-term">雨伞</button></li><li><button type="button" class="product-term">收纳袋</button></li><li><button type="button" class="product-term">青花瓷碗</button></li></ul>
+</section>
+<section class="product-group">
+<h3>宠物及园艺</h3>
+<ul><li><button type="button" class="product-term">花盆</button></li><li><button type="button" class="product-term">育苗盘</button></li><li><button type="button" class="product-term">多肉植物</button></li><li><button type="button" class="product-term">宠物衣服</button></li><li><button type="button" class="product-term">宠物垫</button></li><li><button type="button" class="product-term">猫玩具</button></li><li><button type="button" class="product-term">围栏</button></li></ul>
+</section>
+<section class="product-group">
+<h3>眼镜及配件</h3>
+<ul><li><button type="button" class="product-term">太阳镜</button></li><li><button type="button" class="product-term">金属眼镜</button></li><li><button type="button" class="product-term">儿童眼镜</button></li><li><button type="button" class="product-term">眼镜盒</button></li><li><button type="button" class="product-term">眼镜架</button></li><li><button type="button" class="product-term">眼镜布</button></li></ul>
+</section>
+<section class="product-group">
+<h3>食品</h3>
+<ul><li><button type="button" class="product-term">休闲食品</button></li><li><button type="button" class="product-term">巧克力</button></li><li><button type="button" class="product-term">牛肉干</button></li><li><button type="button" class="product-term">糖果</button></li><li><button type="button" class="product-term">瓜子</button></li><li><button type="button" class="product-term">坚果</button></li><li><button type="button" class="product-term">燕麦</button></li></ul>
+</section>
+<section class="product-group">
+<h3>饮料</h3>
+<ul><li><button type="button" class="product-term">袋泡茶</button></li><li><button type="button" class="product-term">白茶</button></li><li><button type="button" class="product-term">红茶</button></li><li><button type="button" class="product-term">茉莉花茶</button></li><li><button type="button" class="product-term">果汁</button></li><li><button type="button" class="product-term">啤酒</button></li><li><button type="button" class="product-term">矿泉水</button></li></ul>
+</section>
+</div></section>
+<section id="kids" class="category-view" hidden aria-labelledby="kids-title">
+<h2 id="kids-title">母婴 · 玩具</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>童装</h3>
+<ul><li><button type="button" class="product-term">童装</button></li><li><button type="button" class="product-term">童T恤</button></li><li><button type="button" class="product-term">宝宝袜</button></li><li><button type="button" class="product-term">公主裙</button></li><li><button type="button" class="product-term">亲子装</button></li><li><button type="button" class="product-term">儿童内衣</button></li><li><button type="button" class="product-term">婴儿连体衣</button></li></ul>
+</section>
+<section class="product-group">
+<h3>母婴用品</h3>
+<ul><li><button type="button" class="product-term">婴儿纸尿裤</button></li><li><button type="button" class="product-term">湿巾</button></li><li><button type="button" class="product-term">婴儿车</button></li><li><button type="button" class="product-term">围嘴</button></li><li><button type="button" class="product-term">婴儿床</button></li><li><button type="button" class="product-term">睡袋</button></li><li><button type="button" class="product-term">妈咪包</button></li></ul>
+</section>
+<section class="product-group">
+<h3>玩具</h3>
+<ul><li><button type="button" class="product-term">泡泡枪</button></li><li><button type="button" class="product-term">积木</button></li><li><button type="button" class="product-term">早教玩具</button></li><li><button type="button" class="product-term">儿童益智玩具</button></li><li><button type="button" class="product-term">毛绒公仔</button></li><li><button type="button" class="product-term">戏水玩具</button></li><li><button type="button" class="product-term">磁力片</button></li><li><button type="button" class="product-term">玩具礼盒</button></li></ul>
+</section>
+</div></section>
+<section id="accessories" class="category-view" hidden aria-labelledby="accessories-title">
+<h2 id="accessories-title">鞋包 · 配饰</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>鞋靴</h3>
+<ul><li><button type="button" class="product-term">跑步鞋</button></li><li><button type="button" class="product-term">真皮凉鞋</button></li><li><button type="button" class="product-term">雪地靴</button></li><li><button type="button" class="product-term">劳保鞋</button></li><li><button type="button" class="product-term">童鞋</button></li><li><button type="button" class="product-term">高跟鞋</button></li><li><button type="button" class="product-term">沙滩鞋</button></li></ul>
+</section>
+<section class="product-group">
+<h3>箱包</h3>
+<ul><li><button type="button" class="product-term">钱包</button></li><li><button type="button" class="product-term">手包</button></li><li><button type="button" class="product-term">草编包</button></li><li><button type="button" class="product-term">卡包</button></li><li><button type="button" class="product-term">斜挎包</button></li><li><button type="button" class="product-term">学生书包</button></li><li><button type="button" class="product-term">拉杆箱</button></li></ul>
+</section>
+<section class="product-group">
+<h3>配饰</h3>
+<ul><li><button type="button" class="product-term">太阳帽</button></li><li><button type="button" class="product-term">水晶手链</button></li><li><button type="button" class="product-term">真皮皮带</button></li><li><button type="button" class="product-term">儿童发饰</button></li><li><button type="button" class="product-term">丝巾</button></li><li><button type="button" class="product-term">棒球帽</button></li><li><button type="button" class="product-term">领带</button></li></ul>
+</section>
+</div></section>
+<section id="beauty" class="category-view" hidden aria-labelledby="beauty-title">
+<h2 id="beauty-title">美妆 · 日化</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>美容护肤</h3>
+<ul><li><button type="button" class="product-term">面膜</button></li><li><button type="button" class="product-term">面霜</button></li><li><button type="button" class="product-term">洁面乳</button></li><li><button type="button" class="product-term">护肤乳液</button></li><li><button type="button" class="product-term">化妆品OEM</button></li><li><button type="button" class="product-term">保湿精华</button></li></ul>
+</section>
+<section class="product-group">
+<h3>身体护理</h3>
+<ul><li><button type="button" class="product-term">按摩油</button></li><li><button type="button" class="product-term">护手霜</button></li><li><button type="button" class="product-term">沐浴露</button></li><li><button type="button" class="product-term">浴盐</button></li><li><button type="button" class="product-term">香皂</button></li><li><button type="button" class="product-term">泡脚粉</button></li></ul>
+</section>
+<section class="product-group">
+<h3>家清纸品与女性护理</h3>
+<ul><li><button type="button" class="product-term">湿巾</button></li><li><button type="button" class="product-term">抽纸</button></li><li><button type="button" class="product-term">卷纸</button></li><li><button type="button" class="product-term">护理垫</button></li><li><button type="button" class="product-term">卫生巾</button></li><li><button type="button" class="product-term">餐巾纸</button></li></ul>
+</section>
+<section class="product-group">
+<h3>彩妆与化妆工具</h3>
+<ul><li><button type="button" class="product-term">化妆刷</button></li><li><button type="button" class="product-term">粉扑</button></li><li><button type="button" class="product-term">眉夹</button></li><li><button type="button" class="product-term">睫毛夹</button></li><li><button type="button" class="product-term">面膜碗</button></li><li><button type="button" class="product-term">理发剪刀</button></li></ul>
+</section>
+<section class="product-group">
+<h3>美发造型</h3>
+<ul><li><button type="button" class="product-term">洗发水</button></li><li><button type="button" class="product-term">发泥</button></li><li><button type="button" class="product-term">染发剂</button></li><li><button type="button" class="product-term">护发素</button></li><li><button type="button" class="product-term">发膜</button></li><li><button type="button" class="product-term">理发围布</button></li></ul>
+</section>
+<section class="product-group">
+<h3>家庭清洁</h3>
+<ul><li><button type="button" class="product-term">清洁用品</button></li><li><button type="button" class="product-term">洗衣液</button></li><li><button type="button" class="product-term">洗衣机槽清洁剂</button></li><li><button type="button" class="product-term">地板清洗剂</button></li><li><button type="button" class="product-term">除味竹炭包</button></li></ul>
+</section>
+</div></section>
+<section id="digital" class="category-view" hidden aria-labelledby="digital-title">
+<h2 id="digital-title">数码家电 · 汽车用品</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>数码与电脑</h3>
+<ul><li><button type="button" class="product-term">数据线</button></li><li><button type="button" class="product-term">手机钢化膜</button></li><li><button type="button" class="product-term">充电器</button></li><li><button type="button" class="product-term">无线鼠标</button></li><li><button type="button" class="product-term">耳机</button></li><li><button type="button" class="product-term">移动电源</button></li></ul>
+</section>
+<section class="product-group">
+<h3>家用电器</h3>
+<ul><li><button type="button" class="product-term">除湿机</button></li><li><button type="button" class="product-term">蒸汽挂烫机</button></li><li><button type="button" class="product-term">饮水机</button></li><li><button type="button" class="product-term">电风扇</button></li><li><button type="button" class="product-term">剃须刀</button></li><li><button type="button" class="product-term">蓝牙音箱</button></li></ul>
+</section>
+<section class="product-group">
+<h3>汽车用品</h3>
+<ul><li><button type="button" class="product-term">倒车摄像头</button></li><li><button type="button" class="product-term">汽车坐垫</button></li><li><button type="button" class="product-term">发动机护板</button></li><li><button type="button" class="product-term">后视镜</button></li><li><button type="button" class="product-term">车载充电器</button></li><li><button type="button" class="product-term">车载支架</button></li></ul>
+</section>
+</div></section>
+<section id="machinery" class="category-view" hidden aria-labelledby="machinery-title">
+<h2 id="machinery-title">机械 · 五金 · 仪表</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>机械设备</h3>
+<ul><li><button type="button" class="product-term">包装机</button></li><li><button type="button" class="product-term">数控机床</button></li><li><button type="button" class="product-term">输送机</button></li><li><button type="button" class="product-term">注塑机</button></li><li><button type="button" class="product-term">空压机</button></li></ul>
+</section>
+<section class="product-group">
+<h3>五金工具</h3>
+<ul><li><button type="button" class="product-term">扳手</button></li><li><button type="button" class="product-term">钳子</button></li><li><button type="button" class="product-term">螺丝刀</button></li><li><button type="button" class="product-term">紧固件</button></li><li><button type="button" class="product-term">轴承</button></li></ul>
+</section>
+<section class="product-group">
+<h3>仪器仪表</h3>
+<ul><li><button type="button" class="product-term">压力表</button></li><li><button type="button" class="product-term">流量计</button></li><li><button type="button" class="product-term">万用表</button></li><li><button type="button" class="product-term">温度计</button></li><li><button type="button" class="product-term">电子秤</button></li></ul>
+</section>
+</div></section>
+<section id="packaging" class="category-view" hidden aria-labelledby="packaging-title">
+<h2 id="packaging-title">包装 · 办公文教</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>物流包装与辅材</h3>
+<ul><li><button type="button" class="product-term">塑料托盘</button></li><li><button type="button" class="product-term">泡沫箱</button></li><li><button type="button" class="product-term">扎带</button></li><li><button type="button" class="product-term">封箱胶带</button></li><li><button type="button" class="product-term">气柱袋</button></li><li><button type="button" class="product-term">标签贴纸</button></li></ul>
+</section>
+<section class="product-group">
+<h3>塑料包装</h3>
+<ul><li><button type="button" class="product-term">自封袋</button></li><li><button type="button" class="product-term">编织袋</button></li><li><button type="button" class="product-term">背心袋</button></li><li><button type="button" class="product-term">铝箔袋</button></li><li><button type="button" class="product-term">真空袋</button></li></ul>
+</section>
+<section class="product-group">
+<h3>纸与布包装</h3>
+<ul><li><button type="button" class="product-term">彩盒</button></li><li><button type="button" class="product-term">纸盒</button></li><li><button type="button" class="product-term">纸箱</button></li><li><button type="button" class="product-term">茶叶包装盒</button></li><li><button type="button" class="product-term">无纺布袋</button></li></ul>
+</section>
+<section class="product-group">
+<h3>办公文教</h3>
+<ul><li><button type="button" class="product-term">签字笔</button></li><li><button type="button" class="product-term">复印纸</button></li><li><button type="button" class="product-term">文件夹</button></li><li><button type="button" class="product-term">便利贴</button></li><li><button type="button" class="product-term">笔记本</button></li><li><button type="button" class="product-term">白板</button></li></ul>
+</section>
+<section class="product-group">
+<h3>办公设备与家具</h3>
+<ul><li><button type="button" class="product-term">打印机</button></li><li><button type="button" class="product-term">投影机</button></li><li><button type="button" class="product-term">碎纸机</button></li><li><button type="button" class="product-term">墨盒</button></li><li><button type="button" class="product-term">办公桌</button></li><li><button type="button" class="product-term">电脑椅</button></li></ul>
+</section>
+</div></section>
+<section id="electrical" class="category-view" hidden aria-labelledby="electrical-title">
+<h2 id="electrical-title">电工 · 安防</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>电工电气</h3>
+<ul><li><button type="button" class="product-term">开关电源</button></li><li><button type="button" class="product-term">加热器</button></li><li><button type="button" class="product-term">电力电缆</button></li><li><button type="button" class="product-term">空气开关</button></li><li><button type="button" class="product-term">伺服电机</button></li><li><button type="button" class="product-term">逆变器</button></li></ul>
+</section>
+<section class="product-group">
+<h3>个人防护</h3>
+<ul><li><button type="button" class="product-term">防护面屏</button></li><li><button type="button" class="product-term">防尘口罩</button></li><li><button type="button" class="product-term">安全帽</button></li><li><button type="button" class="product-term">防割手套</button></li><li><button type="button" class="product-term">防护鞋</button></li><li><button type="button" class="product-term">洗眼器</button></li></ul>
+</section>
+<section class="product-group">
+<h3>消防与监控</h3>
+<ul><li><button type="button" class="product-term">防火门</button></li><li><button type="button" class="product-term">闭门器</button></li><li><button type="button" class="product-term">无线摄像头</button></li><li><button type="button" class="product-term">灭火器</button></li><li><button type="button" class="product-term">消防水带</button></li><li><button type="button" class="product-term">声光报警器</button></li></ul>
+</section>
+</div></section>
+<section id="lighting" class="category-view" hidden aria-labelledby="lighting-title">
+<h2 id="lighting-title">照明 · 电子</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>照明</h3>
+<ul><li><button type="button" class="product-term">应急灯</button></li><li><button type="button" class="product-term">路灯杆</button></li><li><button type="button" class="product-term">灯泡</button></li><li><button type="button" class="product-term">三防灯</button></li><li><button type="button" class="product-term">太阳能庭院灯</button></li><li><button type="button" class="product-term">舞台灯</button></li></ul>
+</section>
+<section class="product-group">
+<h3>LED灯具与配件</h3>
+<ul><li><button type="button" class="product-term">LED灯带</button></li><li><button type="button" class="product-term">LED工矿灯</button></li><li><button type="button" class="product-term">投光灯外壳</button></li><li><button type="button" class="product-term">灯珠</button></li><li><button type="button" class="product-term">LED节能灯</button></li><li><button type="button" class="product-term">LED天花灯</button></li></ul>
+</section>
+<section class="product-group">
+<h3>电子元器件</h3>
+<ul><li><button type="button" class="product-term">电路板</button></li><li><button type="button" class="product-term">液晶屏</button></li><li><button type="button" class="product-term">金属膜电阻</button></li><li><button type="button" class="product-term">电容</button></li><li><button type="button" class="product-term">防水接头</button></li><li><button type="button" class="product-term">小型继电器</button></li><li><button type="button" class="product-term">散热器</button></li></ul>
+</section>
+</div></section>
+<section id="home" class="category-view" hidden aria-labelledby="home-title">
+<h2 id="home-title">家装建材 · 家纺家饰</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>五金与建材</h3>
+<ul><li><button type="button" class="product-term">防水卷材</button></li><li><button type="button" class="product-term">塑木地板</button></li><li><button type="button" class="product-term">浴室柜</button></li><li><button type="button" class="product-term">合页</button></li><li><button type="button" class="product-term">花洒</button></li><li><button type="button" class="product-term">瓷砖</button></li></ul>
+</section>
+<section class="product-group">
+<h3>家具灯具</h3>
+<ul><li><button type="button" class="product-term">折叠桌</button></li><li><button type="button" class="product-term">置物架</button></li><li><button type="button" class="product-term">办公椅</button></li><li><button type="button" class="product-term">餐桌椅</button></li><li><button type="button" class="product-term">书架</button></li><li><button type="button" class="product-term">鞋柜</button></li><li><button type="button" class="product-term">吸顶灯</button></li></ul>
+</section>
+<section class="product-group">
+<h3>家纺家饰</h3>
+<ul><li><button type="button" class="product-term">酒店床上用品</button></li><li><button type="button" class="product-term">记忆枕</button></li><li><button type="button" class="product-term">地毯</button></li><li><button type="button" class="product-term">四件套</button></li><li><button type="button" class="product-term">纯棉浴巾</button></li><li><button type="button" class="product-term">窗帘</button></li><li><button type="button" class="product-term">蚕丝被</button></li></ul>
+</section>
+</div></section>
+<section id="materials" class="category-view" hidden aria-labelledby="materials-title">
+<h2 id="materials-title">橡塑 · 化工</h2>
+<div class="category-groups">
+<section class="product-group">
+<h3>橡塑</h3>
+<ul><li><button type="button" class="product-term">PP管</button></li><li><button type="button" class="product-term">TPE</button></li><li><button type="button" class="product-term">塑料水箱</button></li><li><button type="button" class="product-term">硅胶密封圈</button></li><li><button type="button" class="product-term">亚克力</button></li><li><button type="button" class="product-term">尼龙管</button></li><li><button type="button" class="product-term">ABS板</button></li></ul>
+</section>
+<section class="product-group">
+<h3>化工材料</h3>
+<ul><li><button type="button" class="product-term">氧化铝</button></li><li><button type="button" class="product-term">包装海绵</button></li><li><button type="button" class="product-term">高分子树脂</button></li><li><button type="button" class="product-term">水性聚氨酯树脂</button></li><li><button type="button" class="product-term">无碱玻璃纤维布</button></li></ul>
+</section>
+<section class="product-group">
+<h3>精细化学品</h3>
+<ul><li><button type="button" class="product-term">明胶</button></li><li><button type="button" class="product-term">高温润滑脂</button></li><li><button type="button" class="product-term">颗粒活性炭</button></li><li><button type="button" class="product-term">增稠剂</button></li><li><button type="button" class="product-term">防水涂料</button></li><li><button type="button" class="product-term">阻垢剂</button></li></ul>
+</section>
+<section class="product-group">
+<h3>冶金矿产</h3>
+<ul><li><button type="button" class="product-term">过滤网</button></li><li><button type="button" class="product-term">铝棒</button></li><li><button type="button" class="product-term">钢丝网</button></li><li><button type="button" class="product-term">铝合金</button></li><li><button type="button" class="product-term">紫铜板</button></li><li><button type="button" class="product-term">6061铝板</button></li></ul>
+</section>
+<section class="product-group">
+<h3>能源材料与设备</h3>
+<ul><li><button type="button" class="product-term">乳化沥青</button></li><li><button type="button" class="product-term">生物质燃料</button></li><li><button type="button" class="product-term">风力发电机叶片</button></li><li><button type="button" class="product-term">电池板</button></li></ul>
+</section>
+</div></section>
+</div>
+</div>
+<section id="product-recommendations" class="product-recommendations" aria-labelledby="recommendations-title"><header><h2 id="recommendations-title">为你推荐</h2><p>图片为品类参考示意</p></header><div class="recommendation-cards"><button type="button" class="product-card" data-product="毛绒公仔" data-catalog="kids" data-group="玩具"><img src="../assets/product-photos/bear.jpg" width="360" height="360" alt="" decoding="async"><span>毛绒公仔</span></button><button type="button" class="product-card" data-product="保温杯" data-catalog="daily" data-group="日用百货"><img src="../assets/product-photos/flask.jpg" width="360" height="360" alt="" decoding="async"><span>保温杯</span></button><button type="button" class="product-card" data-product="毯子" data-catalog="home" data-group="家纺家饰"><img src="../assets/product-photos/blanket.jpg" width="360" height="360" alt="" decoding="async"><span>毯子</span></button><button type="button" class="product-card" data-product="电路板" data-catalog="lighting" data-group="电子元器件"><img src="../assets/product-photos/circuit.jpg" width="360" height="360" alt="" decoding="async"><span>电路板</span></button><button type="button" class="product-card" data-product="纸箱" data-catalog="packaging" data-group="纸与布包装"><img src="../assets/product-photos/carton.jpg" width="360" height="360" alt="" decoding="async"><span>纸箱</span></button></div></section>
+</main>
+<dialog id="product-detail" aria-labelledby="product-title">
+<form method="dialog"><button class="close" aria-label="关闭">×</button></form>
+<p id="product-category"></p>
+<h2 id="product-title"></h2>
+<p>按这个品类查找已收录的工厂资料。</p>
+<a id="product-factories" class="action" href="../?find=factories">找相关工厂</a>
+<a id="product-guide" class="guide" href="../guides/plush-oem.html" hidden>查看毛绒玩具采购指南</a>
+</dialog>
+</body>
+</html>
