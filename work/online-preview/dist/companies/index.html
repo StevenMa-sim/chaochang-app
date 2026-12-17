@@ -1,3 +1,18 @@
-<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>企业资讯 · 源头工厂网</title><link rel="stylesheet" href="../assets/site-typography.css"><link rel="canonical" href="https://yuanfactory.bestcoyote8.chatgpt.site/companies/"><meta name="description" content="查看企业授权公开的工厂档案和文章。"><meta name="robots" content="noindex"><style>body{margin:0;background:#f4f5f3;color:#202720;font:17px/1.7 system-ui,sans-serif}
-main{max-width:760px;margin:48px auto;padding:32px;background:white;border-radius:16px}
-a{color:#8f3514}li{margin-block:12px}@media(max-width:600px){main{margin:0;padding:24px;border-radius:0}}</style><main><a href="../index.html">返回首页</a><h1>企业资讯</h1><p>暂无已开通并授权发布的企业。</p></main></html>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>企业档案 · 源头工厂网</title><link rel="canonical" href="https://yuanfactory.bestcoyote8.chatgpt.site/companies/"><meta name="description" content="查看企业授权公开的工厂档案与采购问答。"><meta name="robots" content="noindex"><link rel="stylesheet" href="../companies/archive.css"></head><body><header class="site-header"><div class="wrap header-row"><a class="brand" href="../">源头工厂网</a><nav aria-label="导航"><a href="../">首页</a><a href="../companies/">企业档案</a><a href="../services/">套餐服务</a><a class="nav-join" href="../merchant/">商家入驻</a></nav></div></header><main class="wrap archive-main"><p class="crumb"><a href="../">首页</a> / 企业档案</p>
+<section class="archive-hero"><div><h1>企业档案</h1><p>了解源头工厂的主营产品、生产能力与采购合作信息，查看企业授权公开的资料。</p></div><div class="hero-aside"><strong>0 家</strong><small>已发布企业档案</small><span>企业资料经授权与核验后公开。</span></div></section>
+<div class="archive-tools"><label for="archive-search">搜索企业<input id="archive-search" type="search" placeholder="输入企业名称、产品或关键词" disabled></label><span class="count" id="archive-count" role="status">共 0 家企业</span></div><div class="archive-grid"><section class="panel"><h2>企业目录</h2><div class="listing" id="archive-list"></div><div class="empty-state"><h3>暂无已发布企业档案</h3><p>企业提交资料并完成核验后，将在此展示。</p></div>
+<div class="sample"><div class="sample-row"><span class="sample-label">档案示例</span><div><h3>企业档案展示结构</h3><p class="muted">入驻企业完成资料核验后，可按以下结构展示信息。</p></div></div>
+<div class="sample-grid"><div><strong>企业简介</strong><span>名称、所在地及生产方向</span></div><div><strong>主营产品</strong><span>产品类别、规格与用途</span></div><div><strong>工厂能力</strong><span>生产工艺、定制及采购条件</span></div><div><strong>每日资讯</strong><span>已核验的工厂介绍及采购问答</span></div></div></div></section>
+<aside class="panel"><h2>企业入驻</h2><ol class="steps"><li><strong>免费申请</strong><br>提交企业基本资料。</li><li><strong>资料核验</strong><br>完善产品与生产信息。</li><li><strong>公开展示</strong><br>展示核验后获准公开的档案。</li></ol><a class="button" href="../merchant/">免费申请入驻</a></aside></div>
+<script>
+const search = document.getElementById('archive-search');
+const cards = [...document.querySelectorAll('.archive-card')];
+search.addEventListener('input', () => {
+  const query = search.value.trim().toLowerCase();
+  let count = 0;
+  cards.forEach(card => { card.hidden = !card.textContent.toLowerCase().includes(query); if (!card.hidden) count++; });
+  document.getElementById('archive-count').textContent = '共 ' + count + ' 家企业';
+  const empty = document.getElementById('no-matches');
+  if (empty) empty.hidden = count > 0;
+});
+</script></main><footer class="wrap footer"><a href="../">源头工厂网</a> · 企业资料与采购资讯</footer></body></html>

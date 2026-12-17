@@ -1,56 +1,59 @@
 <!doctype html>
 <html lang="zh-CN">
+<head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="查询汕头公开招标与采购公告，按行业查看信息和官方公告原文。">
-<title>招标与采购公告 · 源头工厂网</title><link rel="stylesheet" href="assets/site-typography.css">
-<style>
-body{margin:0;background:#f5f5f4;color:#252523;font:16px/1.6 system-ui,sans-serif}
-main{max-width:760px;margin:auto;padding:28px 20px}a{color:#a83c16}article{background:white;border:1px solid #ddd;border-radius:10px;padding:16px;margin:12px 0;overflow-wrap:anywhere}h1{line-height:1.2}article p{margin:6px 0 0;color:#555}
-.procurement-categories{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;margin:20px 0;padding:14px 16px;background:white;border:1px solid #ddd;border-radius:10px}
-</style>
-<main>
-<a href="./index.html">返回首页</a>
-<h1>招标与采购公告</h1>
-<p>首批覆盖汕头部分公开公告。报名条件、截止时间和有效状态请查看原公告。</p>
-<nav class="procurement-categories" aria-label="采购分类">
-<strong>采购分类</strong>
-<a href="./industries/chenghai-toys/">澄海玩具产业带</a>
-<a href="./guides/plush-oem.html">毛绒玩具定制</a>
-<a href="./guides/compare-quotes.html">工厂报价比较</a>
-<a href="./companies/">浏览企业档案</a>
-</nav>
-<p id="status" role="status">正在读取公告…</p>
-<div id="notices"></div>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="浏览公开招标与采购公告，按行业及公告类型搜索，直达官方发布原文，也可填写采购需求。">
+<title>招标与采购 · 源头工厂网</title>
+<link rel="stylesheet" href="./assets/site-typography.css">
+<link rel="stylesheet" href="./assets/procurement-center.css">
+<script src="./assets/procurement-center.js" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <nav class="header-inner" aria-label="网站导航">
+    <a class="brand" href="./index.html"><span class="brand-mark" aria-hidden="true">▥</span>源头工厂网</a>
+    <div class="top-links"><a href="./index.html">首页</a><a href="./?find=factories">找工厂</a><a href="./companies/">企业档案</a><a href="./oem-inquiry.html">OEM 询盘</a><a href="./sample-quality.html">样品与验收</a><a href="./procurement.html" aria-current="page">招标采购</a></div>
+    <a class="btn primary header-cta" href="./procurement-request.html">我要采购</a>
+  </nav>
+</header>
+<main class="page">
+  <nav class="breadcrumbs" aria-label="当前位置"><a href="./index.html">首页</a><span>/</span>招标与采购</nav>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">SOURCING &amp; TENDERS</p>
+      <h1>招标与采购中心</h1>
+      <p class="hero-intro">发现公开采购商机，精准对接源头供应商。<br class="desktop-break">从采购需求到工厂配对，让采购更高效。</p>
+      <div class="hero-actions"><a class="btn primary" href="./procurement-request.html">我要采购</a><a class="btn ghost" href="#notice-center">浏览招标公告</a></div>
+    </div>
+    <div class="hero-image" role="img" aria-label="采购人员在仓储中心核对货物的场景示意图"><span>采购场景示意图</span></div>
+  </section>
+  <section class="quick-links" aria-label="采购服务">
+    <a class="service-card" href="./procurement-request.html"><span class="service-icon" aria-hidden="true">＋</span><div><h2>填写采购需求</h2><p>产品、数量、预算及交付要求</p></div><span class="chevron" aria-hidden="true">›</span></a>
+    <a class="service-card" href="./?find=factories"><span class="service-icon" aria-hidden="true">⌕</span><div><h2>查找源头工厂</h2><p>按地区、行业及认证筛选</p></div><span class="chevron" aria-hidden="true">›</span></a>
+    <a class="service-card" href="./oem-inquiry.html"><span class="service-icon" aria-hidden="true">↗</span><div><h2>OEM / ODM 询盘</h2><p>来图来样、产品设计与打样</p></div><span class="chevron" aria-hidden="true">›</span></a>
+    <a class="service-card" href="./sample-quality.html"><span class="service-icon" aria-hidden="true">✓</span><div><h2>样品与验收</h2><p>质量清单、验收与交付记录</p></div><span class="chevron" aria-hidden="true">›</span></a>
+  </section>
+  <div class="workspace">
+    <section class="notice-panel" id="notice-center" aria-labelledby="notice-heading">
+      <div class="panel-heading"><div><p class="eyebrow">PUBLIC NOTICES</p><h2 id="notice-heading">公开招标与采购公告</h2><p class="subcopy">汇总公开来源的公告链接，首批数据范围为汕头地区。</p></div><span class="source-tag">官方公告源</span></div>
+      <form class="filters" id="notice-filters" role="search" onsubmit="return false">
+        <div class="search-row"><label class="sr-only" for="notice-query">搜索采购公告</label><div class="search-wrap"><span aria-hidden="true">⌕</span><input type="search" id="notice-query" name="query" placeholder="搜索公告名称、行业、发布单位" autocomplete="off"></div><button class="btn primary" type="submit">搜索公告</button></div>
+        <div class="filter-row"><label>行业分类<select id="notice-category" name="category"><option value="">全部行业</option><option>玩具</option><option>塑胶与包材</option><option>五金与设备</option></select></label><label>公告类型<select id="notice-kind" name="kind"><option value="">全部类型</option><option>采购信息</option><option>状态更新</option></select></label><label>发布单位<select id="notice-source" name="source"><option value="">全部来源</option><option>汕头市人民政府</option><option>汕头市政务服务和数据管理局</option></select></label><button type="reset" class="reset">清除筛选</button></div>
+      </form>
+      <div class="result-bar"><strong id="result-count">正在读取公告</strong><span id="status" role="status" aria-live="polite">正在连接公告数据…</span></div>
+      <div id="notices" class="notices" aria-live="polite"></div>
+      <div id="empty-state" class="empty-state" hidden><div class="empty-icon" aria-hidden="true"><span>▤</span></div><h3 id="empty-title">暂时没有公告</h3><p id="empty-description"></p><div class="empty-actions"><button type="button" class="btn secondary" id="empty-action">重新读取</button><a class="btn primary" href="./procurement-request.html">填写采购需求</a></div></div>
+      <p class="notice-footnote">报名条件、提交截止时间、公告变更及有效状态，请以官方原公告为准。</p>
+      <noscript><p>请启用 JavaScript 以读取和筛选公告。也可在右侧直接访问官方信息来源。</p></noscript>
+    </section>
+    <aside class="sidebar">
+      <section class="side-card buyer-card"><p class="eyebrow">FOR BUYERS</p><h2>有明确的采购计划？</h2><p>整理产品需求、采购数量、预算与交期，方便后续与供应商沟通。</p><a class="btn primary full-btn" href="./procurement-request.html">填写采购需求</a><a class="quiet-link" href="./guides/compare-quotes.html">查看工厂报价比较指南 <span aria-hidden="true">›</span></a></section>
+      <section class="side-card"><h2>公告信息来源</h2><p class="side-description">当前接入的公开公告采集范围</p><div class="official-links"><a href="https://www.shantou.gov.cn/cnst/ztzl/ggqsydw/bmgg/index.html" target="_blank" rel="noopener noreferrer"><span>汕头市人民政府</span><span aria-hidden="true">↗</span></a><a href="https://www.shantou.gov.cn/stszwfwsjglj/tzgg/" target="_blank" rel="noopener noreferrer"><span>汕头市政务服务和数据管理局</span><span aria-hidden="true">↗</span></a></div><div class="source-scope"><strong>数据范围</strong><p>首批覆盖玩具、塑胶与包材、五金与设备相关采购公告。</p></div></section>
+      <section class="side-card"><h2>采购指南</h2><div class="guide-links"><a href="./companies/">浏览企业档案<span>›</span></a><a href="./guides/plush-oem.html">毛绒玩具定制指南<span>›</span></a><a href="./guides/compare-quotes.html">如何比较工厂报价<span>›</span></a><a href="./guides/sample-to-production.html">样品到量产验收清单<span>›</span></a></div></section>
+    </aside>
+  </div>
 </main>
-<script>
-const status = document.querySelector('#status');
-fetch('./data/procurement.json', {cache: 'no-cache'}).then(response => {
-  if (!response.ok) throw new Error('公告数据不可用');
-  return response.json();
-}).then(({checkedAt, notices}) => {
-  if (!checkedAt) {
-    status.textContent = '尚未完成首次采集。';
-    return;
-  }
-  const checked = new Intl.DateTimeFormat('zh-CN', {
-    dateStyle: 'long', timeStyle: 'short', timeZone: 'Asia/Shanghai'
-  }).format(new Date(checkedAt));
-  status.textContent = '最近成功检查：' + checked +
-    (notices.length ? '' : '。本次未发现符合范围的公告。');
-  for (const notice of notices) {
-    const url = new URL(notice.url);
-    if (url.protocol !== 'https:' || url.hostname !== 'www.shantou.gov.cn') continue;
-    const card = document.createElement('article');
-    const link = document.createElement('a');
-    link.href = url.href;
-    link.textContent = notice.title;
-    const details = document.createElement('p');
-    details.textContent = [notice.source, notice.category, notice.kind].join(' · ');
-    card.append(link, details);
-    document.querySelector('#notices').append(card);
-  }
-}).catch(() => {
-  status.textContent = '暂时无法读取公告。请通过网站预览地址打开后重试。';
-});
-</script>
+<footer><div class="footer-inner"><strong>源头工厂网</strong><span>面向全球的源头工厂采购平台</span><a href="./index.html">返回首页</a></div></footer>
+</body>
+</html>

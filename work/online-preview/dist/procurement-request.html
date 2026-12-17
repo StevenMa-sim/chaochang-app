@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>我要采购 · 源头工厂网</title>
+<link rel="stylesheet" href="./assets/site-typography.css">
+<link rel="stylesheet" href="./assets/procurement-request.css">
+<script src="./assets/procurement-request.js" defer></script>
+</head>
+<body>
+<header class="request-header">
+  <nav class="request-nav" aria-label="网站导航">
+    <a class="request-brand" href="./index.html">源头工厂网</a>
+    <a href="./procurement.html">招标与采购</a>
+    <span aria-current="page">我要采购</span>
+  </nav>
+</header>
+<main class="request-main">
+  <div class="request-hero">
+    <div>
+      <h1>发布采购需求</h1>
+      <p>填写产品和交付要求，便于后续与合适的源头工厂对接。</p>
+    </div>
+    <a class="request-back" href="./procurement.html">返回招标采购</a>
+  </div>
+  <form id="rfq-form" method="post" action="" onsubmit="return false">
+    <section class="request-panel" aria-labelledby="product-section-title">
+      <div class="request-panel-head">
+        <h2 id="product-section-title">采购需求</h2>
+        <span><span class="required-mark">*</span> 为必填项</span>
+      </div>
+      <div class="request-grid">
+        <div class="request-field full">
+          <label for="rfq-product">采购产品 / Product <span class="required-mark">*</span></label>
+          <input id="rfq-product" name="product" type="text" placeholder="请输入产品名称或服务咨询主题" maxlength="200" required>
+        </div>
+        <div class="request-field full">
+          <label for="rfq-requirements">规格与详细要求 / Requirements <span class="required-mark">*</span></label>
+          <textarea id="rfq-requirements" name="requirements" rows="5" maxlength="5000" placeholder="例如材质、尺寸、工艺、必要证书、包装、使用场景等，未确认的信息可以写待确认。" required></textarea>
+        </div>
+        <div class="request-field">
+          <label for="rfq-quantity">数量与单位 / Quantity</label>
+          <input id="rfq-quantity" name="quantity" type="text" placeholder="例如 1,000 件、500 套" maxlength="100">
+        </div>
+        <div class="request-field">
+          <label for="rfq-delivery">目标交期 / Delivery</label>
+          <input id="rfq-delivery" name="delivery" type="text" placeholder="日期、天数或待确认" maxlength="100">
+        </div>
+        <div class="request-field">
+          <label for="rfq-budget">采购预算（自报，选填）</label>
+          <input id="rfq-budget" name="budget" type="text" placeholder="例如 10,000–20,000" maxlength="100">
+          <small>预算仅供参考，供应商需独立报价。</small>
+        </div>
+        <div class="request-field">
+          <label for="rfq-currency">预算币种</label>
+          <select id="rfq-currency" name="currency">
+            <option value="">未填写</option>
+            <option value="CNY">人民币 CNY</option>
+            <option value="USD">美元 USD</option>
+            <option value="HKD">港元 HKD</option>
+            <option value="EUR">欧元 EUR</option>
+            <option value="JPY">日元 JPY</option>
+            <option value="GBP">英镑 GBP</option>
+            <option value="SGD">新加坡元 SGD</option>
+            <option value="THB">泰铢 THB</option>
+            <option value="IDR">印尼盾 IDR</option>
+            <option value="VND">越南盾 VND</option>
+            <option value="OTHER">其他币种</option>
+          </select>
+        </div>
+        <div class="request-field">
+          <label for="rfq-country">交付国家 / 地区</label>
+          <input id="rfq-country" name="country" type="text" maxlength="120" placeholder="国家或地区，无需填写私人详细地址">
+        </div>
+        <div class="request-field">
+          <label for="rfq-company">采购单位（选填）</label>
+          <input id="rfq-company" name="company" type="text" maxlength="160" placeholder="公司或机构名称" autocomplete="organization">
+        </div>
+      </div>
+    </section>
+    <section class="request-panel" aria-labelledby="contact-section-title">
+      <div class="request-panel-head">
+        <h2 id="contact-section-title">联系方式与授权</h2>
+      </div>
+      <div class="request-grid">
+        <div class="request-field">
+          <label for="rfq-contact">联系人 <span class="required-mark">*</span></label>
+          <input id="rfq-contact" name="contact" type="text" maxlength="100" placeholder="请输入联系人姓名" autocomplete="name" required>
+        </div>
+        <div class="request-field">
+          <label for="rfq-account-contact">当前账号联系方式</label>
+          <input id="rfq-account-contact" type="text" value="登录后读取（待接入）" readonly>
+          <small>正式账号联系方式将在登录功能接通后读取。</small>
+        </div>
+        <div class="request-field">
+          <label for="rfq-email">联系邮箱（自报，选填）</label>
+          <input id="rfq-email" name="email" type="email" maxlength="254" placeholder="name@example.com" autocomplete="email">
+        </div>
+        <div class="recipient-info">
+          <strong>询盘接收范围</strong>
+          <p>正式提交功能开通后，未指定工厂的需求将由获授权的平台运营受理。联系人和详细规格不会自动向所有企业公开。</p>
+        </div>
+      </div>
+      <div class="request-consents">
+        <label>
+          <input name="consent" type="checkbox" required>
+          <span>我已核对需求内容，同意在正式提交后由平台处理采购信息，并仅向所选工厂和获授权运营共享必要联系方式。<span class="required-mark">*</span></span>
+        </label>
+        <label>
+          <input name="publicSummary" type="checkbox">
+          <span>同意在正式提交后公开产品名称概要（选填），联系人及详细规格继续保密。</span>
+        </label>
+      </div>
+    </section>
+    <div class="request-actions">
+      <div class="request-action-note">
+        <strong>采购需求提交尚未开放</strong>
+        <p>当前可填写并保存本次浏览器会话中的草稿，内容暂不会发送给平台、工厂或 AI。</p>
+      </div>
+      <div class="request-buttons">
+        <button type="button" id="rfq-clear" class="request-secondary" disabled>清除草稿</button>
+        <button type="submit" id="rfq-save" class="request-primary" disabled>保存采购草稿</button>
+      </div>
+      <p id="rfq-status" class="request-status" role="status" aria-live="polite" hidden></p>
+      <noscript><p>请启用 JavaScript 以保存采购草稿。</p></noscript>
+    </div>
+  </form>
+</main>
+</body>
+</html>

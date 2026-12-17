@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="源头工厂网样品与验收工作台，整理打样、生产跟进、行业质量清单和出货确认。">
+<meta name="robots" content="noindex">
+<title>样品与验收 · 源头工厂网</title>
+<link rel="stylesheet" href="./assets/site-typography.css">
+<link rel="stylesheet" href="./assets/procurement-request.css">
+<link rel="stylesheet" href="./assets/sample-quality.css">
+<script src="./assets/sample-quality.js" defer></script>
+</head>
+<body>
+<header class="request-header"><nav class="request-nav" aria-label="网站导航"><a class="request-brand quality-brand" href="./">源头工厂网</a><a href="./?find=factories">找工厂</a><a href="./oem-inquiry.html">OEM 询盘</a><a href="./procurement.html">招标采购</a><span aria-current="page">样品与验收</span></nav></header>
+<main class="quality-main">
+<nav class="quality-crumb" aria-label="当前位置"><a href="./">首页</a><span>/</span><span>样品与验收</span></nav>
+<section class="quality-hero">
+<div class="quality-hero-copy"><p class="quality-eyebrow">QUALITY &amp; INSPECTION</p><h1>把控每一道工序，<br>让采购更安心</h1><p>从打样确认到出货验收，建立可追溯的质量记录。提前约定规格、检测和交付条件，让买家与工厂有据可循。</p><div class="quality-hero-actions"><a class="quality-button primary" href="#sample-application">申请样品</a><a class="quality-button light" href="#quality-checklist">创建验收清单</a><a class="quality-button outline-light" href="#saved-records">查看验收记录</a></div></div>
+<div class="quality-hero-picture" role="img" aria-label="工厂质量检验场景示意"><span>质检场景示意图</span></div>
+</section>
+<section class="quality-flow" aria-labelledby="flow-title">
+<div class="quality-title-row"><div><p class="quality-eyebrow">PROCUREMENT WORKFLOW</p><h2 id="flow-title">从样品到交付，五步管理</h2></div><p>依据双方实际确认的记录更新进度</p></div>
+<ol class="quality-steps"><li><a href="#sample-application"><span class="step-number">01</span><strong>申请打样</strong><small>明确规格、数量与费用</small></a></li><li><a href="#sample-confirmation"><span class="step-number">02</span><strong>样品确认</strong><small>锁定样品与修改意见</small></a></li><li><a href="#production-progress"><span class="step-number">03</span><strong>批量生产</strong><small>记录节点及实际进展</small></a></li><li><a href="#quality-checklist"><span class="step-number">04</span><strong>质量验收</strong><small>抽检、报告及整改</small></a></li><li><a href="#shipment-confirmation"><span class="step-number">05</span><strong>确认出货</strong><small>核对包装、数量及文件</small></a></li></ol>
+</section>
+<div class="quality-title-row workspace-heading"><div><p class="quality-eyebrow">QUALITY WORKSPACE</p><h2>样品与验收工作台</h2><p>填写采购项目资料，并随生产阶段持续更新。</p></div><span class="quality-local-badge">本机记录 · 预览版</span></div>
+<div class="quality-layout">
+<form id="quality-form" method="post" action="" onsubmit="return false">
+<section class="request-panel quality-panel" id="sample-application"><div class="request-panel-head"><div><span class="quality-kicker">01 / SAMPLE REQUEST</span><h2>样品申请</h2></div><span><span class="required-mark">*</span> 为必填项</span></div><div class="request-grid">
+<div class="request-field full"><label for="q-product">产品名称 <span class="required-mark">*</span></label><input name="product" id="q-product" required maxlength="200" placeholder="例如：定制保温杯、AI 毛绒玩具"></div>
+<div class="request-field"><label for="q-industry">所属行业 <span class="required-mark">*</span></label><select name="industry" id="q-industry" required><option value="">请选择所属行业</option><optgroup label="工业制造"><option value="metal">五金与不锈钢</option><option value="machinery">机械设备</option><option value="molds">模具与精密加工</option><option value="auto">汽车及零部件</option><option value="tools">手动与电动工具</option><option value="plastics">塑料与橡胶</option><option value="industrial">工业用品及耗材</option><option value="energy">新能源与储能</option></optgroup><optgroup label="电子与电气"><option value="electronics">消费电子</option><option value="components">电子元器件</option><option value="appliances">家用电器</option><option value="lighting">照明与灯具</option><option value="electrical">电气设备与线缆</option><option value="telecom">通信与网络设备</option></optgroup><optgroup label="消费品与家居"><option value="home">家居用品</option><option value="furniture">家具与木制品</option><option value="toys">玩具与礼品</option><option value="clothing">服装与内衣</option><option value="textiles">纺织面料</option><option value="footwear">鞋靴与箱包</option><option value="beauty">美妆与个人护理</option><option value="sports">运动与户外用品</option><option value="pets">宠物用品</option><option value="stationery">文具与办公用品</option><option value="baby">母婴用品</option><option value="jewelry">珠宝首饰与配饰</option><option value="crafts">工艺品与节庆用品</option></optgroup><optgroup label="建筑、包装与原料"><option value="ceramics">陶瓷与卫浴</option><option value="building">建筑材料</option><option value="packaging">包装与印刷</option><option value="chemicals">化工及原材料</option><option value="paper">纸品与纸制品</option><option value="glass">玻璃制品</option></optgroup><optgroup label="食品及其他"><option value="food">食品与饮料</option><option value="agriculture">农产品与农业设备</option><option value="medical">医疗器械与健康用品</option><option value="safety">安防与劳保用品</option><option value="logistics">仓储与物流设备</option><option value="other">其他制造业</option></optgroup></select></div>
+<div class="request-field"><label for="q-supplier">意向工厂 / 供应商</label><input name="supplier" id="q-supplier" maxlength="200" placeholder="已联系的工厂，或待确定"></div>
+<div class="request-field"><label for="q-qty">样品数量</label><input name="quantity" id="q-qty" maxlength="100" placeholder="例如 3 件"></div>
+<div class="request-field"><label for="q-cost">预计打样费用及币种</label><input name="cost" id="q-cost" maxlength="100" placeholder="例如 CNY 300，待报价"></div>
+<div class="request-field"><label for="q-date">目标样品完成日期</label><input name="sampleDate" id="q-date" type="date"></div>
+<div class="request-field"><label for="q-market">目标销售市场</label><input name="market" id="q-market" maxlength="150" placeholder="例如：中国、日本、欧盟"></div>
+<div class="request-field full"><label for="q-spec">产品规格与参考要求</label><textarea name="spec" id="q-spec" rows="3" maxlength="3000" placeholder="尺寸、材质、功能、色号、参考样品与希望达到的效果"></textarea></div>
+<div class="request-field full quality-file"><label for="q-sample-files">参考图片 / 规格书（选填）</label><input id="q-sample-files" type="file" multiple accept="image/*,.pdf,.doc,.docx,.xlsx,.zip"><small data-file-note="sample">仅记录所选文件名称，文件内容不会上传或存储。</small></div>
+</div></section>
+<section class="request-panel quality-panel" id="sample-confirmation"><div class="request-panel-head"><div><span class="quality-kicker">02 / SAMPLE APPROVAL</span><h2>样品确认</h2></div></div><div class="request-grid">
+<div class="request-field"><label for="q-version">样品编号 / 版本</label><input name="version" id="q-version" maxlength="100" placeholder="例如 S-001 / V2"></div>
+<div class="request-field"><label for="q-sample-state">确认结果</label><select name="sampleState" id="q-sample-state"><option value="">未确认</option><option>待修改</option><option>待复样</option><option>已确认</option><option>未通过</option></select></div>
+<div class="request-field full"><label for="q-sample-feedback">测试结果、修改意见与确认记录</label><textarea name="sampleFeedback" id="q-sample-feedback" rows="3" maxlength="3000" placeholder="记录实测规格、颜色差异、修改项、确认人及确认时间"></textarea></div>
+<div class="request-field full quality-file"><label for="q-confirm-files">样品照片 / 测试记录</label><input id="q-confirm-files" type="file" multiple accept="image/*,.pdf,.doc,.docx,.xlsx"><small data-file-note="confirmation">仅记录文件名称。</small></div>
+</div></section>
+<section class="request-panel quality-panel" id="production-progress"><div class="request-panel-head"><div><span class="quality-kicker">03 / PRODUCTION</span><h2>生产进度</h2></div></div><div class="request-grid">
+<div class="request-field"><label for="q-stage">当前生产节点</label><select name="productionStage" id="q-stage"><option value="">待开始</option><option>原料准备</option><option>首件确认</option><option>批量生产</option><option>生产完成</option><option>暂停整改</option></select></div>
+<div class="request-field"><label for="q-percent">已确认完成比例（%）</label><input name="progress" id="q-percent" type="number" min="0" max="100" step="1" placeholder="0–100"></div>
+<div class="request-field"><label for="q-order">大货订单号 / 合同号</label><input name="order" id="q-order" maxlength="100" placeholder="选填"></div>
+<div class="request-field"><label for="q-production-date">预计完成日期</label><input name="productionDate" id="q-production-date" type="date"></div>
+<div class="request-field full"><label for="q-production-note">生产进度记录</label><textarea name="productionNote" id="q-production-note" rows="3" maxlength="3000" placeholder="记录日期、已完成数量、生产异常及下一个节点"></textarea></div>
+<div class="request-field full quality-file"><label for="q-production-files">现场图片 / 进度报告</label><input id="q-production-files" type="file" multiple accept="image/*,.pdf,.xlsx"><small data-file-note="production">仅记录文件名称。</small></div>
+</div></section>
+<section class="request-panel quality-panel" id="quality-checklist"><div class="request-panel-head"><div><span class="quality-kicker">04 / INSPECTION</span><h2>行业质量验收清单</h2></div><span id="q-count">0 项已记录</span></div>
+<p class="quality-note">根据所选行业生成建议检查项目；请按实际采购合同、适用标准及检测结果填写，不能替代正式的检测或认证。</p>
+<div class="quality-checkhead"><strong id="q-check-title">请先选择所属行业</strong><button type="button" class="quality-small-button" id="q-add-check">＋ 自定义检查项</button></div>
+<div id="q-checklist" class="quality-checklist" aria-label="验收检查项目"></div>
+<div class="request-grid quality-inspection-grid">
+<div class="request-field"><label for="q-lot">验货批次 / 数量</label><input id="q-lot" name="lot" maxlength="150" placeholder="例如 PO-001 / 100 件"></div>
+<div class="request-field"><label for="q-method">抽检及通过标准</label><input id="q-method" name="method" maxlength="300" placeholder="按合同填写抽样方案与接收条件"></div>
+<div class="request-field"><label for="q-inspection-source">验货方式</label><select name="inspectionSource" id="q-inspection-source"><option value="">待确定</option><option>买家自行验货</option><option>工厂自检</option><option>第三方验货（待联系）</option><option>第三方验货（已安排）</option></select></div>
+<div class="request-field"><label for="q-inspector">验货机构 / 人员及报告编号</label><input id="q-inspector" name="inspector" maxlength="200" placeholder="仅填写真实的机构或报告信息"></div>
+<div class="request-field full"><label for="q-cert">检测与认证资料记录</label><textarea id="q-cert" name="cert" maxlength="3000" rows="3" placeholder="目标市场要求、报告编号、有效期、核验结果或待确认文件"></textarea></div>
+<div class="request-field full quality-file"><label for="q-report-files">第三方验货报告 / 检测报告</label><input id="q-report-files" type="file" multiple accept="image/*,.pdf,.doc,.docx,.xlsx"><small data-file-note="report">仅记录文件名称；不会发起第三方服务。</small></div>
+<div class="request-field full"><label for="q-issue">异常问题与整改要求</label><textarea name="issue" id="q-issue" rows="3" maxlength="3000" placeholder="问题描述、不合格数量、责任方、整改措施与截止日期"></textarea></div>
+<div class="request-field"><label for="q-correction">整改 / 复验状态</label><select name="correction" id="q-correction"><option value="">未记录</option><option>待整改</option><option>整改中</option><option>待复验</option><option>复验通过</option><option>复验未通过</option></select></div>
+<div class="request-field"><label for="q-final">实际验收结论</label><select name="inspectionResult" id="q-final"><option value="">未确认</option><option>待复验</option><option>未通过</option><option>已通过（自行记录）</option></select></div>
+</div></section>
+<section class="request-panel quality-panel" id="shipment-confirmation"><div class="request-panel-head"><div><span class="quality-kicker">05 / DELIVERY</span><h2>出货确认</h2></div></div><div class="request-grid">
+<div class="request-field"><label for="q-shipment">出货状态</label><select id="q-shipment" name="shipment"><option value="">未确认</option><option>待验收</option><option>待装箱</option><option>双方已确认可出货</option><option>已出货</option></select></div>
+<div class="request-field"><label for="q-ship-date">计划 / 实际出货日期</label><input name="shipmentDate" id="q-ship-date" type="date"></div>
+<div class="request-field full"><label for="q-shipping-note">包装清单、数量及出货文件</label><textarea name="shippingNote" id="q-shipping-note" maxlength="3000" rows="3" placeholder="箱规、标签、数量、出货单据、最终验收报告及注意事项"></textarea></div>
+<div class="request-field full quality-file"><label for="q-shipping-files">出货文件 / 最终验收照片</label><input id="q-shipping-files" type="file" multiple accept="image/*,.pdf,.xlsx"><small data-file-note="shipment">仅记录文件名称。</small></div>
+</div></section>
+<div class="request-actions quality-actions">
+<div class="request-action-note"><strong>保存为本机采购项目</strong><p>记录保存在当前浏览器，未发送给工厂或第三方机构；原始附件需自行保存。</p></div>
+<div class="request-buttons"><button type="button" id="q-new" class="request-secondary" disabled>新建项目</button><button type="submit" id="q-save" class="request-primary" disabled>保存验收记录</button></div>
+<p id="q-status" class="request-status" role="status" aria-live="polite" hidden></p>
+<noscript><p>启用 JavaScript 后可生成行业清单与保存本机记录。</p></noscript>
+</div>
+</form>
+<aside class="quality-sidebar">
+<section class="quality-side-card"><h2>项目概览</h2><p class="quality-side-sub">当前填写项目</p><dl class="quality-summary"><div><dt>产品</dt><dd id="q-summary-product">待填写</dd></div><div><dt>所属行业</dt><dd id="q-summary-industry">待选择</dd></div><div><dt>样品状态</dt><dd id="q-summary-sample">未确认</dd></div><div><dt>生产进度</dt><dd id="q-summary-production">待开始</dd></div><div><dt>验收结论</dt><dd id="q-summary-result">未确认</dd></div><div><dt>出货状态</dt><dd id="q-summary-shipment">未确认</dd></div></dl><button type="submit" form="quality-form" class="quality-button quick-save" id="q-quick-save" disabled>保存当前记录</button><p id="q-quick-status" class="quality-quick-status" hidden></p><a class="quality-button side" id="q-factories" href="./?find=factories">按行业找工厂</a></section>
+<section class="quality-side-card" id="saved-records"><div class="quality-title-row"><h2>验收记录</h2><span id="q-record-count" class="quality-count">0</span></div><p class="quality-side-sub">查看、继续编辑或导出已保存的本机项目。</p><div id="q-record-list"><p class="quality-empty">暂无已保存记录。</p></div></section>
+<section class="quality-side-card"><h2>采购指南</h2><a class="quality-guide" href="./guides/sample-to-production.html">样品到量产验收清单</a><a class="quality-guide" href="./guides/compare-quotes.html">如何比较工厂报价</a><a class="quality-guide" href="./oem-inquiry.html">填写 OEM / ODM 定制询盘</a></section>
+</aside>
+</div>
+<section class="quality-faq"><p class="quality-eyebrow">COMMON QUESTIONS</p><h2>常见问题</h2><details><summary>如何判断样品是否符合要求？</summary><p>先依据双方确认的规格、版本、参考样品与适用标准逐项检查。记录实测值、偏差及图片，明确可接受范围，必要时复样。</p></details><details><summary>什么时候安排第三方验货？</summary><p>可根据订单价值、工厂历史表现、风险及合同要求在生产中或出货前安排。应独立确认验货机构资质和范围；本页暂不代为预约。</p></details><details><summary>验收未通过还可以出货吗？</summary><p>应按照合同要求处理不合格项，记录整改与复验结果，取得采购双方的实际出货确认。平台上的自填记录不构成认证或放行指令。</p></details><details><summary>资料会自动提交给工厂吗？</summary><p>当前为本机工作台，记录保存在浏览器，附件原文件不会被上传。对接账户与服务端后才会支持采购方、供应商和第三方的协作。</p></details></section>
+</main><footer class="quality-footer">源头工厂网 · 面向全球的源头工厂采购平台</footer>
+</body></html>

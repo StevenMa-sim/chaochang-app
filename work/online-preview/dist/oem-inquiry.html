@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>OEM / ODM 定制询盘 · 源头工厂网</title>
+<link rel="stylesheet" href="./assets/site-typography.css">
+<link rel="stylesheet" href="./assets/procurement-request.css">
+<link rel="stylesheet" href="./assets/oem-inquiry.css">
+<script src="./assets/oem-inquiry.js" defer></script>
+</head>
+<body>
+<header class="request-header">
+  <nav class="request-nav" aria-label="网站导航">
+    <a class="request-brand" href="./index.html">源头工厂网</a>
+    <a href="./procurement.html">招标与采购</a>
+    <span aria-current="page">OEM 询盘</span>
+  </nav>
+</header>
+<main class="request-main oem-main">
+  <div class="request-hero oem-hero">
+    <div>
+      <h1>OEM / ODM 定制询盘</h1>
+      <p>从产品创意、来图来样到打样和批量生产，整理完整的定制需求，方便工厂了解规格与报价条件。</p>
+    </div>
+    <a class="request-back" href="./procurement-request.html">常规采购需求</a>
+  </div>
+  <div class="oem-layout">
+    <form id="oem-form" method="post" action="" onsubmit="return false">
+      <section class="request-panel" id="oem-product" aria-labelledby="oem-product-title">
+        <div class="request-panel-head"><h2 id="oem-product-title">产品与合作方式</h2><span><span class="required-mark">*</span> 为必填项</span></div>
+        <div class="request-grid">
+          <div class="request-field full">
+            <label for="oem-name">产品名称 <span class="required-mark">*</span></label>
+            <input id="oem-name" name="product" type="text" maxlength="200" placeholder="例如 电动毛绒玩具、定制保温杯" required>
+          </div>
+          <div class="request-field">
+            <label for="oem-industry">所属行业 <span class="required-mark">*</span></label>
+            <select id="oem-industry" name="industry" required>
+              <option value="">请选择所属行业</option><optgroup label="工业制造"><option value="metal">五金与不锈钢</option><option value="machinery">机械设备</option><option value="molds">模具与精密加工</option><option value="auto">汽车及零部件</option><option value="tools">手动与电动工具</option><option value="plastics">塑料与橡胶</option><option value="industrial">工业用品及耗材</option><option value="energy">新能源与储能</option></optgroup><optgroup label="电子与电气"><option value="electronics">消费电子</option><option value="components">电子元器件</option><option value="appliances">家用电器</option><option value="lighting">照明与灯具</option><option value="electrical">电气设备与线缆</option><option value="telecom">通信与网络设备</option></optgroup><optgroup label="消费品与家居"><option value="home">家居用品</option><option value="furniture">家具与木制品</option><option value="toys">玩具与礼品</option><option value="clothing">服装与内衣</option><option value="textiles">纺织面料</option><option value="footwear">鞋靴与箱包</option><option value="beauty">美妆与个人护理</option><option value="sports">运动与户外用品</option><option value="pets">宠物用品</option><option value="stationery">文具与办公用品</option><option value="baby">母婴用品</option><option value="jewelry">珠宝首饰与配饰</option><option value="crafts">工艺品与节庆用品</option></optgroup><optgroup label="建筑、包装与原料"><option value="ceramics">陶瓷与卫浴</option><option value="building">建筑材料</option><option value="packaging">包装与印刷</option><option value="chemicals">化工及原材料</option><option value="paper">纸品与纸制品</option><option value="glass">玻璃制品</option></optgroup><optgroup label="食品及其他"><option value="food">食品与饮料</option><option value="agriculture">农产品与农业设备</option><option value="medical">医疗器械与健康用品</option><option value="safety">安防与劳保用品</option><option value="logistics">仓储与物流设备</option><option value="other">其他制造业</option></optgroup>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="oem-mode">合作模式 <span class="required-mark">*</span></label>
+            <select id="oem-mode" name="mode" required>
+              <option value="">请选择合作模式</option>
+              <option value="OEM">OEM · 按要求生产</option>
+              <option value="ODM">ODM · 工厂协助设计与生产</option>
+              <option value="drawing">来图加工</option>
+              <option value="sample">来样加工</option>
+              <option value="undecided">待工厂建议</option>
+            </select>
+          </div>
+          <div class="request-field full">
+            <label for="oem-requirements">产品规格与详细需求 <span class="required-mark">*</span></label>
+            <textarea id="oem-requirements" name="requirements" rows="5" maxlength="5000" placeholder="描述产品用途、材料、尺寸、功能、目标效果、需要保留的设计细节等。未确定的内容可填写待确认。" required></textarea>
+          </div>
+        </div>
+        <div class="oem-specific" id="oem-specific" hidden>
+          <h3>行业附加规格 <small>选填</small></h3>
+          <div id="oem-specific-fields" class="request-grid"></div>
+        </div>
+        <div class="oem-attachments">
+          <label class="oem-files-label" for="oem-files">参考图片及附件（选填）</label>
+          <div class="oem-file-box">
+            <input id="oem-files" type="file" multiple accept="image/*,.pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.zip,.stl,.step,.stp,.iges,.igs,.dwg,.dxf,.ai,.psd">
+            <p>支持选择产品参考图、设计图纸、规格书与常见 3D 文件。附件暂留在本机，提交后台开通后才能上传。</p>
+            <ul id="oem-file-list" class="oem-file-list" hidden></ul>
+            <button id="oem-file-clear" type="button" class="oem-text-button" hidden>清除选中文件</button>
+            <p id="oem-file-reminder" class="oem-reminder" hidden></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="request-panel" id="oem-order" aria-labelledby="oem-order-title">
+        <div class="request-panel-head"><h2 id="oem-order-title">订单与交付条件</h2></div>
+        <div class="request-grid">
+          <div class="request-field">
+            <label for="oem-quantity">首次预计订单数量 <span class="required-mark">*</span></label>
+            <input id="oem-quantity" name="quantity" type="text" maxlength="100" placeholder="例如 1,000 件" required>
+          </div>
+          <div class="request-field">
+            <label for="oem-annual">预计后续采购量（选填）</label>
+            <input id="oem-annual" name="futureQuantity" type="text" maxlength="120" placeholder="例如 每季度 5,000 件或待确认">
+          </div>
+          <div class="request-field">
+            <label for="oem-price">目标单价（选填）</label>
+            <input id="oem-price" name="targetPrice" type="text" maxlength="100" placeholder="例如 20–30 / 件">
+            <small>目标价格由采购方自报，供应商根据规格独立报价。</small>
+          </div>
+          <div class="request-field">
+            <label for="oem-currency">目标单价币种</label>
+            <select id="oem-currency" name="currency">
+              <option value="">未填写</option><option value="CNY">人民币 CNY</option><option value="USD">美元 USD</option><option value="HKD">港元 HKD</option><option value="EUR">欧元 EUR</option><option value="JPY">日元 JPY</option><option value="GBP">英镑 GBP</option><option value="SGD">新加坡元 SGD</option><option value="THB">泰铢 THB</option><option value="IDR">印尼盾 IDR</option><option value="VND">越南盾 VND</option><option value="OTHER">其他币种</option>
+            </select>
+          </div>
+          <div class="request-field">
+            <label for="oem-delivery">大货目标交期</label>
+            <input id="oem-delivery" name="delivery" type="text" maxlength="100" placeholder="日期、天数或待确认">
+          </div>
+          <div class="request-field">
+            <label for="oem-market">销售市场 / 交付地区</label>
+            <input id="oem-market" name="market" type="text" maxlength="150" placeholder="国家或地区，例如 中国、日本、欧盟">
+          </div>
+        </div>
+      </section>
+
+      <section class="request-panel" id="oem-custom" aria-labelledby="oem-custom-title">
+        <div class="request-panel-head"><h2 id="oem-custom-title">打样、定制与质量</h2></div>
+        <div class="request-grid">
+          <div class="request-field full">
+            <label for="oem-sample">是否需要打样</label>
+            <select id="oem-sample" name="sampleNeeded"><option value="pending">待确认</option><option value="yes">需要打样</option><option value="no">暂不需要</option></select>
+          </div>
+          <div class="request-field oem-sample-field" hidden>
+            <label for="oem-sample-qty">样品数量</label>
+            <input id="oem-sample-qty" name="sampleQuantity" type="text" placeholder="例如 3 件" maxlength="100" disabled>
+          </div>
+          <div class="request-field oem-sample-field" hidden>
+            <label for="oem-sample-date">样品目标完成时间</label>
+            <input id="oem-sample-date" name="sampleDeadline" type="text" placeholder="日期或预计天数" maxlength="100" disabled>
+          </div>
+          <fieldset class="oem-brand-options full">
+            <legend>品牌定制要求（可多选）</legend>
+            <div class="oem-checkbox-grid">
+              <label><input name="brandLogo" type="checkbox"> LOGO / 品牌标识</label>
+              <label><input name="brandLabels" type="checkbox"> 吊牌及标签</label>
+              <label><input name="brandPackaging" type="checkbox"> 包装定制</label>
+              <label><input name="brandColor" type="checkbox"> 颜色或外观定制</label>
+            </div>
+          </fieldset>
+          <div class="request-field full">
+            <label for="oem-brand-details">其他定制说明</label>
+            <textarea id="oem-brand-details" name="brandDetails" rows="3" maxlength="1500" placeholder="例如 LOGO 位置、品牌色、包装材质、印刷要求"></textarea>
+          </div>
+          <div class="request-field full">
+            <label for="oem-certification">认证及质量验收要求（选填）</label>
+            <textarea id="oem-certification" name="certification" rows="3" maxlength="1500" placeholder="例如目标市场要求的认证或测试、抽检标准、特殊验收要求。按产品实际需要填写。"></textarea>
+          </div>
+        </div>
+      </section>
+
+      <section class="request-panel" id="oem-contact" aria-labelledby="oem-contact-title">
+        <div class="request-panel-head"><h2 id="oem-contact-title">联系信息与授权</h2></div>
+        <div class="request-grid">
+          <div class="request-field">
+            <label for="oem-contact-name">联系人 <span class="required-mark">*</span></label>
+            <input id="oem-contact-name" name="contact" type="text" maxlength="100" placeholder="请输入联系人姓名" autocomplete="name" required>
+          </div>
+          <div class="request-field">
+            <label for="oem-company">采购企业（选填）</label>
+            <input id="oem-company" name="company" type="text" maxlength="160" placeholder="公司或机构名称" autocomplete="organization">
+          </div>
+          <div class="request-field">
+            <label for="oem-phone">联系电话（选填）</label>
+            <input id="oem-phone" name="phone" type="tel" maxlength="50" placeholder="含国家或地区区号" autocomplete="tel">
+          </div>
+          <div class="request-field">
+            <label for="oem-email">联系邮箱（选填）</label>
+            <input id="oem-email" name="email" type="email" maxlength="254" placeholder="name@example.com" autocomplete="email">
+          </div>
+        </div>
+        <div class="request-consents">
+          <label><input name="consent" type="checkbox" required><span>我已核对上述需求，同意在正式提交后由平台处理询盘，仅向获授权的运营及所选工厂共享必要资料。<span class="required-mark">*</span></span></label>
+          <label><input name="publicSummary" type="checkbox"><span>同意在正式提交后公开产品名称概要（选填），详细规格、设计附件与联系方式继续保密。</span></label>
+        </div>
+      </section>
+      <div class="request-actions oem-actions">
+        <div class="request-action-note"><strong>正式询盘提交尚未开放</strong><p>当前可保存本次浏览器会话中的询盘草稿。附件需重新选择，资料暂不会发送给工厂或 AI。</p></div>
+        <div class="request-buttons"><button type="button" id="oem-clear" class="request-secondary" disabled>清除草稿</button><button type="submit" id="oem-save" class="request-primary" disabled>保存询盘草稿</button></div>
+        <p id="oem-status" class="request-status" role="status" aria-live="polite" hidden></p>
+        <noscript><p>请启用 JavaScript 以使用行业联动字段与草稿功能。</p></noscript>
+      </div>
+    </form>
+
+    <aside class="oem-sidebar" aria-label="询盘概览">
+      <div class="oem-summary">
+        <h2>询盘概览</h2>
+        <dl>
+          <div><dt>产品</dt><dd id="oem-summary-product">待填写</dd></div>
+          <div><dt>行业</dt><dd id="oem-summary-industry">待选择</dd></div>
+          <div><dt>合作模式</dt><dd id="oem-summary-mode">待选择</dd></div>
+          <div><dt>订单数量</dt><dd id="oem-summary-quantity">待填写</dd></div>
+          <div><dt>附件</dt><dd id="oem-summary-files">0 个</dd></div>
+        </dl>
+        <a id="oem-find-factories" href="./?find=factories" class="oem-find">按行业浏览工厂</a>
+      </div>
+      <nav class="oem-section-nav" aria-label="表单栏目">
+        <h3>填写栏目</h3>
+        <a href="#oem-product">产品与合作方式</a><a href="#oem-order">订单与交付条件</a><a href="#oem-custom">打样、定制与质量</a><a href="#oem-contact">联系信息与授权</a>
+      </nav>
+      <div class="oem-guides">
+        <h3>询盘参考</h3>
+        <a href="./guides/plush-oem.html">毛绒玩具 OEM 询盘指南</a>
+        <a href="./sample-quality.html">进入样品与验收工作台</a>
+        <a href="./guides/sample-to-production.html">样品到量产验收清单</a>
+        <a href="./guides/compare-quotes.html">如何比较工厂报价</a>
+      </div>
+    </aside>
+  </div>
+</main>
+</body>
+</html>
