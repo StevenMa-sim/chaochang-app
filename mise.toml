@@ -1,0 +1,4 @@
+# Optional development tools for the static site.
+[tools]
+node = "24.22.3"
+pnpm = "11.25.0"
